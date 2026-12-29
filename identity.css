@@ -1,0 +1,12 @@
+/* HAIYI shared visual identity */
+:root{--bg:#060913!important;--panel:#0c1525!important;--panel2:#0f1f34!important;--line:#213148!important;--line2:#243956!important;--cy:#4cdcf3!important;--mut:#a2b4cc!important;--r:7px!important}
+body{font-family:system-ui,"Microsoft JhengHei",sans-serif!important;background:#060913!important}
+.top{background:#081120!important;backdrop-filter:none!important}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #53dbef;outline-offset:2px}
+.card,.heroArt,.btnP,.btnG,.btn.pri{border-radius:7px!important}
+a.btnP,.btn.pri{color:#061223!important;background:#50def5!important}
+.heroArt{background:#0b1526!important}
+.list .card{background:transparent;border:0;border-bottom:1px solid #23344a;border-radius:0!important;padding-block:16px}
+.list .card:hover{background:#0c192b}
+h1{letter-spacing:-.02em}
+@media(min-width:800px){.top .brand{letter-spacing:.045em}.hero h1{font-size:clamp(36px,4vw,56px)}}

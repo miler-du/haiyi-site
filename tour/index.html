@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><script src="/bridge.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#060913">
+<title>HAIYI FX｜海奕智研科技・虛擬資金投資練習</title>
+<link rel="icon" href="assets/logo.png">
+
+
+<style>
+body{margin:0;background:#060913}
+html{scroll-behavior:smooth}
+a{color:#5fe3f5}a:hover{color:#a6f1fb}
+.btnP{transition:transform .15s,box-shadow .15s}.btnP:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,199,230,.35)}
+.btnG:hover{background:rgba(255,255,255,.08)}
+.navA{color:#b8c2e0;text-decoration:none}.navA:hover{color:#ffffff}
+.stepB{cursor:pointer}.stepB:hover{border-color:#00C7E6}
+.shot{transition:transform .2s}.shot:hover{transform:translateY(-4px)}
+.rail{scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.railBtn{cursor:pointer}.railBtn:hover{border-color:#5fe3f5;color:#ffffff}
+.langB{cursor:pointer}.langB:hover{border-color:#5fe3f5;color:#ffffff}
+</style>
+<!-- Google Analytics（GA4）-->
+<link rel="stylesheet" href="/identity.css"></head>
+<body>
+<div style="font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; color: #e8ecf8; background: #060913; min-height: 100vh; position: relative">
+
+
+<div style="display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 10px 20px; background: linear-gradient(90deg, #0a5f73, #4b1f8a); font-size: 14px; font-weight: 700; text-align: center">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>
+<span>第一批試用者招募中・你的意見會直接決定下一版</span>
+</div>
+
+
+<div style="padding:15px 5vw;display:flex;justify-content:flex-end"><select style="font:inherit;border:none;background:#0d1630;color:#9ae9f8;padding:10px 16px" aria-label="產品章節" onchange="if(this.value){location.hash=this.value;this.selectedIndex=0}">
+ <option value="">產品章節</option><option value="basics">新手看這裡</option><option value="rank">段位挑戰</option><option value="demo">實機展示</option><option value="founder">創辦人</option><option value="trust">安心機制</option></select></div>
+
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 40px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; align-items: center; gap: 12px; color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em"><span style="width: 40px; height: 1px; background: #00C7E6"></span><span>虛擬資金・投資練習場</span></div>
+<h1 style="margin: 0; font-size: clamp(34px, 7.6vw, 56px); line-height: 1.22; font-weight: 900; letter-spacing: .01em"><span style="display: block">想學投資，</span><span style="display: block; background: linear-gradient(90deg, #00C7E6, #A23BFF); -webkit-background-clip: text; background-clip: text; color: transparent">但不想先繳學費？</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.8; color: #c9d1ea">很多人學投資的第一步，就是直接拿真錢下場，學費往往很貴。HAIYI 給你一筆 <b style="color: #ffffff">1 萬美元的虛擬資金</b>，從看懂 K 線、下第一筆單到設好停損，一步一步練；用完了，按一下就能重來。</p>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: #dfe5f6">
+
+<div style="display: flex; gap: 12px; align-items: baseline"><span style="color: #00C7E6; font-weight: 700">—</span><span><b style="color: #ffffff">打開就能練：</b>基礎練習內建示範行情，不用註冊。HAIYI FX 1.0 預覽採邀請制，需要用 Google 登入</span></div>
+
+<div style="display: flex; gap: 12px; align-items: baseline"><span style="color: #00C7E6; font-weight: 700">—</span><span><b style="color: #ffffff">新手有人帶：</b>3 分鐘互動引導，帶你看懂 K 線、下第一筆單、設好停損</span></div>
+
+<div style="display: flex; gap: 12px; align-items: baseline"><span style="color: #00C7E6; font-weight: 700">—</span><span><b style="color: #ffffff">成本照實算：</b>點差、隔夜利息、50% 強制平倉，下單前就先算給你看</span></div>
+
+</div>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px">
+<a href="/learn/index.html" class="btnP" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 30px; border-radius: 999px; background: linear-gradient(90deg, #00C7E6, #A23BFF); color: #ffffff; font-weight: 900; font-size: 18px; text-decoration: none">免費開始練習</a>
+<a href="#basics" class="btnG" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid rgba(0,199,230,.6); color: #e8ecf8; font-weight: 700; font-size: 17px; text-decoration: none">30 秒看懂怎麼用</a>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; border: 1px dashed rgba(162,59,255,.55); background: rgba(162,59,255,.07)">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c48bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 9.5h8M8 12.5h5"></path></svg>
+<span style="font-size: 15px; line-height: 1.7; color: #dfe5f6"><b style="color: #ffffff">這是早期版本。</b>我們正在找第一批試用者，你的每一個意見都會直接決定下一版。<a href="../#contact" data-site="contact" style="font-weight: 700">告訴我們你的想法 →</a></span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #8f9bbf">※ 僅供模擬練習與學習研究，非真實金融交易平台，亦非投資顧問服務。</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; position: relative; padding-bottom: 40px">
+<div style="border-radius: 14px; overflow: hidden; border: 1px solid rgba(0,199,230,.35); box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(162,59,255,.2)">
+<div style="display: flex; gap: 6px; padding: 9px 12px; background: #0B1120; border-bottom: 1px solid #1e2a4c"><span style="width: 10px; height: 10px; border-radius: 50%; background: #3a4566"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #3a4566"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #3a4566"></span><span style="margin-left: 10px; font-size: 12px; color: #8f9bbf">HAIYI FX 1.0 預覽</span></div>
+<img fetchpriority="high" src="assets/n_desk.jpg" alt="HAIYI FX 電腦版畫面：報價清單、K線、下單與帳戶面板" style="display: block; width: 100%; height: auto">
+</div>
+<img fetchpriority="high" src="assets/n_novice.jpg" alt="手機新手版畫面：USD/JPY 圖表與買賣按鈕" style="position: absolute; right: -10px; bottom: 0; width: 26%; border-radius: 18px; border: 3px solid #1e2a4c; box-shadow: 0 20px 50px rgba(0,0,0,.7)">
+</div>
+</section>
+
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 8px 24px 56px">
+<div style="display: flex; flex-wrap: wrap; border: 1px solid #1e2a4c; border-radius: 16px; background: #0B1120; overflow: hidden">
+
+<div style="flex: 1 1 200px; padding: 24px; border-right: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c; margin: 0 -1px -1px 0"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; line-height: 1.15; color: #5fe3f5">US$10,000</div><div style="font-size: 14px; color: #b8c2e0; margin-top: 4px; line-height: 1.6">虛擬資金，用完可以重來</div></div>
+
+<div style="flex: 1 1 200px; padding: 24px; border-right: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c; margin: 0 -1px -1px 0"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; line-height: 1.15; color: #5fe3f5">17 步</div><div style="font-size: 14px; color: #b8c2e0; margin-top: 4px; line-height: 1.6">新手互動引導，邊做邊學</div></div>
+
+<div style="flex: 1 1 200px; padding: 24px; border-right: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c; margin: 0 -1px -1px 0"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; line-height: 1.15; color: #c48bff">5 階</div><div style="font-size: 14px; color: #b8c2e0; margin-top: 4px; line-height: 1.6">段位挑戰：銅、銀、金、白金、鑽石</div></div>
+
+<div style="flex: 1 1 200px; padding: 24px; border-right: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c; margin: 0 -1px -1px 0"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; line-height: 1.15; color: #c48bff">0 元</div><div style="font-size: 14px; color: #b8c2e0; margin-top: 4px; line-height: 1.6">基礎練習，免費開放。不用綁信用卡</div></div>
+
+</div>
+</section>
+
+
+<section id="promise" style="max-width: 1200px; margin: 0 auto; padding: 8px 24px 80px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 48px; padding: clamp(28px, 5vw, 48px); border-radius: 22px; border: 1px solid rgba(0,199,230,.4); background: radial-gradient(circle at 100% 0%, rgba(162,59,255,.16), transparent 55%), radial-gradient(circle at 0% 100%, rgba(0,199,230,.12), transparent 55%), #0B1120">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">我們的承諾</div>
+<h2 style="margin: 0; font-size: clamp(26px, 5vw, 38px); line-height: 1.35; font-weight: 900">我們不靠你的交易賺錢，所以不會催你入金。</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.85; color: #c9d1ea">很多模擬帳戶的最終目的，是讓你開一個真實帳戶。HAIYI 不接真錢，也不經手任何交易。你要練多久、要不要上場，都由你自己決定。</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px; padding: 24px; border-radius: 16px; background: #060913; border: 1px solid #1e2a4c">
+<b style="font-size: 18px">為什麼免費？</b>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #b8c2e0">HAIYI 還在早期開發階段。我們希望想學的人，不用先付學費就能開始，所以基礎練習免費開放。之後推出的進階復盤會另外收費，價格公布前不會收取任何費用。</p>
+</div>
+</div>
+</section>
+
+
+<section id="basics" style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 88px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center; margin-bottom: 40px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">新手看這裡</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.6vw, 40px); line-height: 1.3; font-weight: 900">第一次聽到「外匯」？30 秒看懂</h2>
+<p style="margin: 0; max-width: 700px; font-size: 17px; line-height: 1.8; color: #c9d1ea">就像學開車要先上駕訓場、飛行員要先練模擬機，投資也該先在不會受傷的地方練習。</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 30px; border-radius: 18px; display: flex; flex-direction: column; gap: 12px; background: #0B1120; border: 1px solid #1e2a4c">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1; color: #2a3866">01</div>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4">外匯和黃金是什麼？</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #c9d1ea"><b style="color: #ffffff"></b>美元換日圓、歐元換美元的匯率，還有黃金的價格，一天 24 小時都在變動。買在低點、賣在高點，中間的差價就是獲利；反過來就是虧損。</p>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 30px; border-radius: 18px; display: flex; flex-direction: column; gap: 12px; background: #0B1120; border: 1px solid #1e2a4c">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1; color: #2a3866">02</div>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4">為什麼大家說它危險？</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #c9d1ea"><b style="color: #ffffff"></b>真實交易常用「槓桿」：放一點錢，就能做大好幾倍的交易，賺和賠都會被放大。沒練習就直接上場，很容易一下子就賠掉。</p>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 30px; border-radius: 18px; display: flex; flex-direction: column; gap: 12px; background: linear-gradient(180deg, rgba(0,199,230,.12), #0B1120); border: 1px solid rgba(0,199,230,.45)">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; line-height: 1; color: #00C7E6">03</div>
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4">HAIYI 怎麼幫你？</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.85; color: #c9d1ea"><b style="color: #ffffff">示範行情，虛擬資金。成本照規則算。</b>新手會犯的錯，先在這裡犯完；看懂風險有多大，再自己決定要不要、以及怎麼面對真實市場。</p>
+</div>
+
+</div>
+<p style="margin: 22px 0 0; text-align: center; font-size: 14px; color: #8f9bbf">HAIYI 不鼓勵任何人投入真實交易，也不提供任何買賣建議。</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center">
+
+<a href="#start" class="btnG" style="flex: 1 1 260px; max-width: 360px; display: flex; flex-direction: column; gap: 4px; padding: 18px 22px; border-radius: 16px; border: 1px solid #1e2a4c; background: #0B1120; color: #e8ecf8; text-decoration: none"><b style="font-size: 18px">我是新手 →</b><span style="font-size: 14px; color: #8f9bbf">看新手版怎麼一步步帶你</span></a>
+
+<a href="#rank" class="btnG" style="flex: 1 1 260px; max-width: 360px; display: flex; flex-direction: column; gap: 4px; padding: 18px 22px; border-radius: 16px; border: 1px solid #1e2a4c; background: #0B1120; color: #e8ecf8; text-decoration: none"><b style="font-size: 18px">我有交易經驗 →</b><span style="font-size: 14px; color: #8f9bbf">挑戰 5 個段位，練風險紀律</span></a>
+
+
+</div>
+</section>
+
+
+<section id="start" style="background: #0B1120; border-top: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 36px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">兩種開始方式</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3; font-weight: 900">新手有人帶，老手有挑戰</h2>
+<p style="margin: 0; max-width: 760px; font-size: 17px; line-height: 1.8; color: #c9d1ea">第一次打開會先問你：是交易新手，還是有經驗？之後隨時可以在設定裡切換。</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-wrap: wrap; gap: 24px; padding: 26px; border-radius: 20px; border: 1px solid #1e2a4c; background: #060913">
+<div style="flex: 0 0 180px; margin: 0 auto; aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_tut.jpg" alt="新手版＋互動引導" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(0,199,230,.5); color: #a6f1fb; font-size: 13px; font-weight: 700">我是新手</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 900; line-height: 1.4">新手版＋互動引導</h3>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #dfe5f6; line-height: 1.65">
+<div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>只留 3 個商品、市價下單，畫面乾淨好上手</span></div><div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>17 步互動引導：看 K 線、懂買價賣價、下第一筆單、設停損</span></div><div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>沒設停損就下單，會先提醒你一次</span></div><div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>單筆上限 1 手，避免一不小心下太大</span></div>
+</div>
+</div>
+</div>
+
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-wrap: wrap; gap: 24px; padding: 26px; border-radius: 20px; border: 1px solid #1e2a4c; background: #060913">
+<div style="flex: 0 0 180px; margin: 0 auto; aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_m_ind.jpg" alt="專業版：自由練習或段位挑戰" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(0,199,230,.5); color: #a6f1fb; font-size: 13px; font-weight: 700">我有經驗</span>
+<h3 style="margin: 0; font-size: 22px; font-weight: 900; line-height: 1.4">專業版：自由練習或段位挑戰</h3>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #dfe5f6; line-height: 1.65">
+<div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>完整介面：多圖表、技術指標、繪圖工具、限價與停損單</span></div><div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>自由練習：自由調整虛擬資金、重設練習帳戶</span></div><div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>段位挑戰：固定資金、完成任務升級，練的是紀律</span></div><div style="display: flex; gap: 10px"><span style="color: #00C7E6; font-weight: 700">—</span><span>兩個帳戶各自獨立，互不影響</span></div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="rank" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 44px; align-items: flex-start">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">段位挑戰</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3; font-weight: 900">資金越來越少，規則越來越嚴</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.85; color: #c9d1ea">晉級不看賺多少，只看有沒有照計畫做。每升一級，起始資金變少，單筆風險和最大回撤的上限也更嚴。到了金以後，沒設停損就不能送出。</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid #1e2a4c; background: #0B1120">
+<div style="display: flex; align-items: center; gap: 8px; flex: 0 0 122px"><span style="width: 12px; height: 12px; border-radius: 50%; flex: none; background: #d08a4e; box-shadow: 0 0 12px #d08a4e"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; color: #8f9bbf; font-weight: 700">Lv1</span><span style="font-size: 17px; font-weight: 900; white-space: nowrap; color: #d08a4e">銅</span></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 84px"><small style="font-size: 12px; color: #8f9bbf">起始資金</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px">$10,000</b></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 96px"><small style="font-size: 12px; color: #8f9bbf">紀律達成率</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: #5fe3f5">≥80%</b></div>
+<span style="flex: 1 1 160px; font-size: 14px; color: #dfe5f6; line-height: 1.5">5 筆・單筆風險 ≤5%・回撤 ≤20%</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid #1e2a4c; background: #0B1120">
+<div style="display: flex; align-items: center; gap: 8px; flex: 0 0 122px"><span style="width: 12px; height: 12px; border-radius: 50%; flex: none; background: #c3cbd9; box-shadow: 0 0 12px #c3cbd9"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; color: #8f9bbf; font-weight: 700">Lv2</span><span style="font-size: 17px; font-weight: 900; white-space: nowrap; color: #c3cbd9">銀</span></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 84px"><small style="font-size: 12px; color: #8f9bbf">起始資金</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px">$5,000</b></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 96px"><small style="font-size: 12px; color: #8f9bbf">紀律達成率</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: #5fe3f5">≥85%</b></div>
+<span style="flex: 1 1 160px; font-size: 14px; color: #dfe5f6; line-height: 1.5">8 筆・2 天・單筆風險 ≤4%・回撤 ≤15%</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid #1e2a4c; background: #0B1120">
+<div style="display: flex; align-items: center; gap: 8px; flex: 0 0 122px"><span style="width: 12px; height: 12px; border-radius: 50%; flex: none; background: #f2c14e; box-shadow: 0 0 12px #f2c14e"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; color: #8f9bbf; font-weight: 700">Lv3</span><span style="font-size: 17px; font-weight: 900; white-space: nowrap; color: #f2c14e">金</span></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 84px"><small style="font-size: 12px; color: #8f9bbf">起始資金</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px">$3,000</b></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 96px"><small style="font-size: 12px; color: #8f9bbf">紀律達成率</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: #5fe3f5">≥90%</b></div>
+<span style="flex: 1 1 160px; font-size: 14px; color: #dfe5f6; line-height: 1.5">10 筆・3 天・單筆風險 ≤3%・回撤 ≤12%</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid #1e2a4c; background: #0B1120">
+<div style="display: flex; align-items: center; gap: 8px; flex: 0 0 122px"><span style="width: 12px; height: 12px; border-radius: 50%; flex: none; background: #5eead4; box-shadow: 0 0 12px #5eead4"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; color: #8f9bbf; font-weight: 700">Lv4</span><span style="font-size: 17px; font-weight: 900; white-space: nowrap; color: #5eead4">白金</span></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 84px"><small style="font-size: 12px; color: #8f9bbf">起始資金</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px">$2,000</b></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 96px"><small style="font-size: 12px; color: #8f9bbf">紀律達成率</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: #5fe3f5">≥90%</b></div>
+<span style="flex: 1 1 160px; font-size: 14px; color: #dfe5f6; line-height: 1.5">15 筆・5 天・單筆風險 ≤2%・回撤 ≤10%</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid #1e2a4c; background: #0B1120">
+<div style="display: flex; align-items: center; gap: 8px; flex: 0 0 122px"><span style="width: 12px; height: 12px; border-radius: 50%; flex: none; background: #b79cff; box-shadow: 0 0 12px #b79cff"></span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 14px; color: #8f9bbf; font-weight: 700">Lv5</span><span style="font-size: 17px; font-weight: 900; white-space: nowrap; color: #b79cff">鑽石</span></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 84px"><small style="font-size: 12px; color: #8f9bbf">起始資金</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px">$1,000</b></div>
+<div style="display: flex; flex-direction: column; flex: 0 0 96px"><small style="font-size: 12px; color: #8f9bbf">紀律達成率</small><b style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; color: #5fe3f5">≥95%</b></div>
+<span style="flex: 1 1 160px; font-size: 14px; color: #dfe5f6; line-height: 1.5">20 筆・7 天・單筆風險 ≤2%・回撤 ≤8%</span>
+</div>
+
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px; color: #dfe5f6; line-height: 1.7">
+<div style="display: flex; gap: 10px"><span style="color: #A23BFF; font-weight: 700">—</span><span>失敗就重來本關，已拿到的段位、證書和經驗值都保留</span></div><div style="display: flex; gap: 10px"><span style="color: #A23BFF; font-weight: 700">—</span><span>每升一級，頭像框跟著進化</span></div><div style="display: flex; gap: 10px"><span style="color: #A23BFF; font-weight: 700">—</span><span>過關拿到「模擬練習證書」，可以存成圖片分享</span></div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #8f9bbf">段位與證書只代表模擬練習紀錄，使用虛擬資金，不代表任何專業資格或投資能力認證。</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; padding: 30px; border: 1px solid #1e2a4c; border-radius: 7px; background: #0B1120">
+<h3 style="margin: 0 0 8px; font-size: 22px">怎樣算一筆紀律交易？</h3>
+<div style="padding: 18px 0; border-bottom: 1px solid #1e2a4c"><b style="color: #5fe3f5">進場前</b><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.8; color: #dfe5f6">先設好停損，再送出。</p></div>
+<div style="padding: 18px 0; border-bottom: 1px solid #1e2a4c"><b style="color: #5fe3f5">下多大</b><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.8; color: #dfe5f6">碰到停損時的預計虧損，不超過本關上限。</p></div>
+<div style="padding: 18px 0; border-bottom: 1px solid #1e2a4c"><b style="color: #5fe3f5">持倉中</b><p style="margin: 6px 0 0; font-size: 16px; line-height: 1.8; color: #dfe5f6">不放寬，也不移除停損。</p></div>
+<p style="margin: 18px 0 0; font-size: 16px; line-height: 1.8">三項都做到才算，賺賠不影響。</p>
+<p style="margin: 10px 0 0; font-size: 14px; line-height: 1.7; color: #f0cf8a">App 正在更新為這套規則，更新前仍使用舊版任務。</p>
+</div>
+</section>
+
+
+<section id="demo" style="background: #0B1120; border-top: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 0 1 340px; min-width: 0; margin: 0 auto">
+<div style="border-radius: 28px; padding: 10px; background: #141d38; border: 1px solid #2a3866; box-shadow: 0 30px 70px rgba(0,0,0,.6)">
+<video src="assets/demo_new.mp4" poster="assets/poster_new.jpg" controls="" autoplay="" muted="" loop="" playsinline="" style="display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 20px; background: #000; object-fit: cover"></video>
+</div>
+<p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: #8f9bbf">實機錄影：新手版下單、一鍵設停損、查看持倉</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">PRODUCT DEMO</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3; font-weight: 900"><span style="display: block">手機隨手練，電腦專心看。</span><span style="display: block">同一個網址，同一份帳戶。</span></h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.8; color: #c9d1ea">手機直向是 App，橫過來變成全螢幕 K 線；用電腦打開就是三欄大畫面。你的虛擬餘額、持倉和畫線可以透過 Google 雲端同步，換裝置接著練。</p>
+<div style="display: flex; gap: 14px; margin-top: 8px"><img loading="lazy" decoding="async" src="assets/c_onb.jpg" alt="第一次開啟：選擇新手或有經驗" class="shot" style="flex: 1 1 0; min-width: 0; border-radius: 14px; border: 1px solid #2a3866"><img loading="lazy" decoding="async" src="assets/c_tut2.jpg" alt="新手引導：下第一筆單" class="shot" style="flex: 1 1 0; min-width: 0; border-radius: 14px; border: 1px solid #2a3866"></div>
+</div>
+</div>
+</section>
+
+
+<section id="why" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 40px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">WHY HAIYI</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3; font-weight: 900">想學投資的人，常卡在這三件事</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 30px; border-radius: 16px; background: #0B1120; border: 1px solid #1e2a4c; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4">練習帳戶會到期</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #b8c2e0">很多模擬帳戶只有短期試用，到期就歸零，有的還要先留電話、等業務聯絡。</p>
+<div style="margin-top: auto; padding-top: 14px; border-top: 1px dashed #1e2a4c; font-size: 15px; color: #5fe3f5; font-weight: 700; line-height: 1.6">HAIYI：新手版打開網址就能用，不會到期</div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 30px; border-radius: 16px; background: #0B1120; border: 1px solid #1e2a4c; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4">練習跟實戰差太多</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #b8c2e0">很多模擬器不算交易成本（買賣價差、過夜利息），虧太多也不會被強制結束，練起來很順，真的上場才發現完全不一樣。</p>
+<div style="margin-top: auto; padding-top: 14px; border-top: 1px dashed #1e2a4c; font-size: 15px; color: #5fe3f5; font-weight: 700; line-height: 1.6">HAIYI：把真實交易會遇到的成本都算進去</div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 30px; border-radius: 16px; background: #0B1120; border: 1px solid #1e2a4c; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.4">交流群充滿帶單詐騙</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #b8c2e0">想找人討論，常被拉進「老師帶單」群組，新手很難分辨。</p>
+<div style="margin-top: auto; padding-top: 14px; border-top: 1px dashed #1e2a4c; font-size: 15px; color: #5fe3f5; font-weight: 700; line-height: 1.6">HAIYI：只有練習，沒有老師、不帶單，也不賣任何訊號</div>
+</div>
+
+</div>
+</section>
+
+
+<section id="founder" style="background: #0B1120; border-top: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c">
+<div style="max-width: 1000px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 36px; align-items: center">
+<img loading="lazy" decoding="async" src="assets/founder.jpg" alt="創辦人 Ethen" style="flex: 0 0 150px; width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 2px solid #00C7E6; box-shadow: 0 0 0 6px rgba(0,199,230,.1)">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">創辦人的話</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.6vw, 40px); line-height: 1.3; font-weight: 900">我為什麼做 HAIYI</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<span style="padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(0,199,230,.4); background: rgba(0,199,230,.08); font-size: 13px; font-weight: 700; color: #a6f1fb">謹慎派學習者</span>
+
+<span style="padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(0,199,230,.4); background: rgba(0,199,230,.08); font-size: 13px; font-weight: 700; color: #a6f1fb">站在新手這邊</span>
+
+<span style="padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(0,199,230,.4); background: rgba(0,199,230,.08); font-size: 13px; font-weight: 700; color: #a6f1fb">上線後天天更新</span>
+
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px; padding-left: clamp(0px, 3vw, 28px); border-left: 2px solid rgba(162,59,255,.5)">
+
+<p style="margin: 0; font-size: clamp(17px, 2.4vw, 20px); line-height: 1.95; color: #dfe5f6">我對投資一直很好奇，但我是個謹慎的人，不想拿辛苦存下來的錢，去賭一個自己還沒搞懂的東西。</p>
+
+<p style="margin: 0; font-size: clamp(17px, 2.4vw, 20px); line-height: 1.95; color: #dfe5f6">我試過一些練習工具：有的過一陣子就到期，有的要先留電話、等業務聯絡，有的太簡單，練完跟真實市場是兩回事。</p>
+
+<p style="margin: 0; font-size: clamp(17px, 2.4vw, 20px); line-height: 1.95; color: #dfe5f6">所以我做了 HAIYI：資金是虛擬的、成本照實計算，也沒有人會催你入金。我希望它能陪著跟我一樣謹慎的人，也陪著曾經小賠過、想重新打好基本功的人。先把功課做足，再決定下一步。</p>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 20px">— Ethen</b><span style="font-size: 14px; color: #8f9bbf">海奕智研科技 HAIYI 創辦人</span></div>
+<a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/ethen_vale/" class="btnG" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #A23BFF; color: #e8ecf8; font-weight: 700; text-decoration: none">追蹤我的開發日誌 @ethen_vale</a>
+</div>
+</div>
+</section>
+
+
+<section id="pro" style="background: #0B1120; border-top: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c; overflow: hidden">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px">
+<div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">持續更新中</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3; font-weight: 900">上線後，每天都在變好</h2>
+<p style="margin: 0; max-width: 760px; font-size: 17px; line-height: 1.8; color: #c9d1ea">從第一版上線到現在，幾乎每天都有新功能。新手可以只用最簡單的買賣；等你準備好了，技術指標、畫線、限價單和帳戶風控都在這裡。</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px">
+<span style="font-size: 14px; color: #8f9bbf">左右滑動看更多 →</span>
+<div style="display: flex; gap: 8px">
+<button type="button" class="railBtn" onclick="rail(this,-1)" aria-label="上一張" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #2a3866; background: #0B1120; color: #b8c2e0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" class="railBtn" onclick="rail(this,1)" aria-label="下一張" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #2a3866; background: #0B1120; color: #b8c2e0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+<div class="rail" style="display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 24px 18px; margin: 0 -24px; scroll-padding-left: 24px">
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_m_order.jpg" alt="下單前先看風險" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">下單前先看風險<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">點差、隔夜利息、停損會虧多少、停利能賺多少，按下去之前就算好</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_m_ind.jpg" alt="技術指標" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">技術指標<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">布林通道、均線、RSI、MACD 可以同時開，參數也能自己調</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_m_draw.jpg" alt="畫線工具" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">畫線工具<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">趨勢線、斐波那契回撤、矩形、文字標註，直接畫在 K 線上</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_trade.jpg" alt="帳戶風控" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">帳戶風控<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">保證金比例、槓桿、浮動損益即時計算，跌到 50% 會強制平倉</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/n_hist.jpg" alt="交易紀錄與統計" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">交易紀錄與統計<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">已實現損益、獲利筆數占比、平均獲利與虧損，一眼看懂自己</span></figcaption>
+</figure>
+
+</div>
+</div>
+</section>
+
+
+<section id="lang" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px; overflow: hidden">
+<div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">四種語言</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3; font-weight: 900">繁中、English、日本語、한국어</h2>
+<p style="margin: 0; max-width: 760px; font-size: 17px; line-height: 1.8; color: #c9d1ea">介面和新聞都能一鍵切換；交易術語使用專業對照，不是機器硬翻。</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px">
+<span style="font-size: 14px; color: #8f9bbf">左右滑動看更多 →</span>
+<div style="display: flex; gap: 8px">
+<button type="button" class="railBtn" onclick="rail(this,-1)" aria-label="上一張" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #2a3866; background: #0B1120; color: #b8c2e0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" class="railBtn" onclick="rail(this,1)" aria-label="下一張" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #2a3866; background: #0B1120; color: #b8c2e0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+<div class="rail" style="display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 4px 24px 18px; margin: 0 -24px; scroll-padding-left: 24px">
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/lang_pick.jpg" alt="一鍵切換語言" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">一鍵切換語言<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">介面與新聞同步切換</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/en_hist.jpg" alt="English" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">English<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">交易紀錄與績效統計</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/ja_info.jpg" alt="日本語" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">日本語<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">交易時段與技術指標狀態</span></figcaption>
+</figure>
+
+<figure style="flex: 0 0 auto; width: min(72vw, 260px); scroll-snap-align: start; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="aspect-ratio: 390 / 844; border-radius: 18px; overflow: hidden; border: 1px solid #2a3866; background: #070b18"><img loading="lazy" decoding="async" src="assets/ko_news.jpg" alt="한국어" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: top"></div>
+<figcaption style="font-size: 16px; font-weight: 700">한국어<span style="display: block; font-weight: 400; font-size: 14px; color: #8f9bbf; margin-top: 4px; line-height: 1.55">財經新聞與經濟日曆</span></figcaption>
+</figure>
+
+</div>
+</section>
+
+
+<section id="unlock" style="background: #0B1120; border-top: 1px solid #1e2a4c; border-bottom: 1px solid #1e2a4c">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center; margin-bottom: 40px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">解鎖藍圖</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.6vw, 40px); line-height: 1.3; font-weight: 900">現在就能用，接下來會更好</h2>
+<p style="margin: 0; max-width: 720px; font-size: 17px; line-height: 1.8; color: #c9d1ea">基礎練習免費開放。段位挑戰也會列入免費範圍，目前仍在邀請制預覽，開放後會在這裡公布。</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 26px; border-radius: 18px; display: flex; flex-direction: column; gap: 16px; border: 1px solid rgba(0,199,230,.55); background: linear-gradient(180deg, rgba(0,199,230,.1), #060913 70%)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: .1em; color: #8f9bbf">STAGE A</span>
+<span style="padding: 4px 12px; border-radius: 999px; background: #00C7E6; color: #060913; font-size: 13px; font-weight: 900">現在可用</span>
+</div>
+
+
+<div style="height: 150px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(0,199,230,.45)"><img loading="lazy" decoding="async" src="assets/n_novice.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+
+<h3 style="margin: 0; font-size: 22px; font-weight: 900; line-height: 1.35">練習工具</h3>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #dfe5f6; line-height: 1.6">
+<span>— 新手版＋17 步互動引導</span><span>— 段位挑戰 Lv1–Lv5 與練習證書</span><span>— 點差、隔夜利息、強制平倉照實計算</span><span>— 技術指標、畫線工具、四種語言</span>
+</div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 26px; border-radius: 18px; display: flex; flex-direction: column; gap: 16px; border: 1px solid #1e2a4c; background: #060913">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: .1em; color: #8f9bbf">STAGE B</span>
+<span style="padding: 4px 12px; border-radius: 999px; border: 1px solid #A23BFF; color: #d6b4ff; font-size: 13px; font-weight: 700">開發中</span>
+</div>
+
+<div style="position: relative; height: 150px; border-radius: 12px; overflow: hidden; border: 1px solid #1e2a4c">
+<img loading="lazy" decoding="async" src="assets/n_desk.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; filter: blur(9px) saturate(.7); transform: scale(1.15)">
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: rgba(6,9,19,.55)">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#e8ecf8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"></path></svg>
+<span style="font-size: 13px; font-weight: 700; color: #e8ecf8">即將開放</span>
+</div>
+</div>
+
+
+<h3 style="margin: 0; font-size: 22px; font-weight: 900; line-height: 1.35">進階復盤與資訊</h3>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #dfe5f6; line-height: 1.6">
+<span>— 失敗原因與風險復盤報告</span><span>— 紀律報告卡（不比賺多少）</span><span>— 官方一手財經資訊與事件提醒</span>
+</div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; padding: 26px; border-radius: 18px; display: flex; flex-direction: column; gap: 16px; border: 1px solid #1e2a4c; background: #060913">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: .1em; color: #8f9bbf">STAGE C</span>
+<span style="padding: 4px 12px; border-radius: 999px; border: 1px solid #A23BFF; color: #d6b4ff; font-size: 13px; font-weight: 700">規劃中</span>
+</div>
+
+<div style="position: relative; height: 150px; border-radius: 12px; overflow: hidden; border: 1px solid #1e2a4c">
+<img loading="lazy" decoding="async" src="assets/chat.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; filter: blur(9px) saturate(.7); transform: scale(1.15)">
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: rgba(6,9,19,.55)">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#e8ecf8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"></rect><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"></path></svg>
+<span style="font-size: 13px; font-weight: 700; color: #e8ecf8">即將開放</span>
+</div>
+</div>
+
+
+<h3 style="margin: 0; font-size: 22px; font-weight: 900; line-height: 1.35">社群與合作</h3>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #dfe5f6; line-height: 1.6">
+<span>— 匿名交流區（目前為示範訊息）</span><span>— 伺服器驗證的排行榜與校園競賽</span><span>— 與講師、出版社合作的練習關卡</span>
+</div>
+</div>
+
+</div>
+<p style="margin: 22px 0 0; text-align: center; font-size: 14px; color: #8f9bbf">開放時程依開發進度公布；我們只承諾已經做得到的事。</p>
+</div>
+</section>
+
+
+<section id="trust" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">安心機制</div>
+<h2 style="margin: 0; font-size: clamp(28px, 5.4vw, 40px); font-weight: 900; line-height: 1.3">我們怎麼保護你</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 8px; background: rgba(0,199,230,.15); color: #5fe3f5; display: flex; align-items: center; justify-content: center; font-weight: 700">1</span><span style="line-height: 1.75; color: #dfe5f6; font-size: 16px">第一次使用必須先閱讀並同意《風險與模擬聲明》，提供四種語言</span></div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 8px; background: rgba(0,199,230,.15); color: #5fe3f5; display: flex; align-items: center; justify-content: center; font-weight: 700">2</span><span style="line-height: 1.75; color: #dfe5f6; font-size: 16px">技術指標只顯示客觀數值，不會出現買賣建議或保證獲利的字眼</span></div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 8px; background: rgba(0,199,230,.15); color: #5fe3f5; display: flex; align-items: center; justify-content: center; font-weight: 700">3</span><span style="line-height: 1.75; color: #dfe5f6; font-size: 16px">新手沒設停損就下單，會先跳出提醒；段位挑戰從金開始，每筆都必須設停損</span></div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 8px; background: rgba(0,199,230,.15); color: #5fe3f5; display: flex; align-items: center; justify-content: center; font-weight: 700">4</span><span style="line-height: 1.75; color: #dfe5f6; font-size: 16px">示範行情、交流區的示範訊息都會清楚標示，不會假裝成真實資料</span></div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 8px; background: rgba(0,199,230,.15); color: #5fe3f5; display: flex; align-items: center; justify-content: center; font-weight: 700">5</span><span style="line-height: 1.75; color: #dfe5f6; font-size: 16px">段位和證書只代表模擬練習紀錄，不代表任何專業資格或投資能力</span></div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 8px; background: rgba(0,199,230,.15); color: #5fe3f5; display: flex; align-items: center; justify-content: center; font-weight: 700">6</span><span style="line-height: 1.75; color: #dfe5f6; font-size: 16px">基礎練習的完成紀錄只存在你的瀏覽器。HAIYI FX 1.0 預覽會先說明並取得同意，再記錄使用情況與模擬交易，用來改善產品</span></div>
+
+</div>
+</div>
+<div style="flex: 0 1 300px; min-width: 0; margin: 0 auto">
+<img loading="lazy" decoding="async" src="assets/consent_new.jpg" alt="第一次開啟時必須同意的聲明畫面" style="width: 100%; border-radius: 22px; border: 1px solid #2a3866; box-shadow: 0 24px 60px rgba(0,0,0,.6)">
+<p style="margin: 12px 0 0; text-align: center; font-size: 13px; color: #8f9bbf">第一次開啟時必須同意的聲明畫面</p>
+</div>
+</section>
+
+
+<section id="progress" style="background: #060913; border-top: 1px solid #1e2a4c">
+<div style="max-width: 880px; margin: 0 auto; padding: 80px 24px 72px">
+<div style="color: #5fe3f5; font-size: 14px; font-weight: 700; letter-spacing: .2em">PROGRESS</div>
+<h2 style="margin: 10px 0 6px; font-size: clamp(26px, 5vw, 36px); line-height: 1.3; font-weight: 900">開發進度</h2>
+<p style="margin: 0 0 28px; color: #b8c2e0; font-size: 15px">每次更新都會記錄在這裡。最後更新：2026 年 12 月 8 日</p>
+<ol style="list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid #1e2a4c; display: flex; flex-direction: column; gap: 22px">
+<li style="position: relative"><span style="position: absolute; left: -30px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #00C7E6"></span><div style="color: #5fe3f5; font-size: 13px; font-weight: 700">2026 年 11 月</div><div style="font-size: 18px; font-weight: 800; margin: 2px 0 4px">HAIYI FX 模擬器公開測試</div><p style="margin: 0; color: #b8c2e0; font-size: 15px; line-height: 1.7">以示範行情練習外匯／黃金模擬交易，也可接上自備的行情金鑰。支援手機直向、橫向與電腦版，加入價格警報與段位挑戰。</p></li>
+<li style="position: relative"><span style="position: absolute; left: -30px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #00C7E6"></span><div style="color: #5fe3f5; font-size: 13px; font-weight: 700">2026 年 11 月 30 日</div><div style="font-size: 18px; font-weight: 800; margin: 2px 0 4px">新手練習上線</div><p style="margin: 0; color: #b8c2e0; font-size: 15px; line-height: 1.7">推出免註冊的新手模式，每一課都有自己的練習畫面；模擬器也加入官方財經新聞快訊，定時自動更新。</p></li>
+<li style="position: relative"><span style="position: absolute; left: -30px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #00C7E6"></span><div style="color: #5fe3f5; font-size: 13px; font-weight: 700">2026 年 12 月</div><div style="font-size: 18px; font-weight: 800; margin: 2px 0 4px">HAIYI 學院上線</div><p style="margin: 0; color: #b8c2e0; font-size: 15px; line-height: 1.7">推出可依商品與主題篩選的教學筆記庫。</p></li>
+</ol></div></section>
+
+<section id="contact" style="background: #0B1120; border-top: 1px solid #1e2a4c">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 72px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 460px; min-width: 0; padding: 26px 30px; border-radius: 18px; border: 1px solid #1e2a4c; background: #060913; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 240px"><b style="font-size: 19px">給我們意見</b><span style="font-size: 14px; color: #b8c2e0; line-height: 1.7">用了覺得哪裡難懂、想要什麼功能，都歡迎直接告訴我。</span></div>
+<a href="../#contact" data-site="contact" class="btnG" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #A23BFF; color: #e8ecf8; font-weight: 700; text-decoration: none">來信告訴我</a>
+</div>
+
+<div style="flex: 1 1 460px; min-width: 0; padding: 26px 30px; border-radius: 18px; border: 1px solid #1e2a4c; background: #060913; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 240px"><b style="font-size: 19px">合作洽詢</b><span style="font-size: 14px; color: #b8c2e0; line-height: 1.7">財經講師、出版社或其他合作，歡迎來信索取合作資料。</span></div>
+<a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/ethen_vale/" class="btnG" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #A23BFF; color: #e8ecf8; font-weight: 700; text-decoration: none">IG 聯絡 @ethen_vale</a>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<footer style="border-top: 1px solid #1e2a4c; padding: 40px 24px 120px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center">
+<div style="display: flex; align-items: center; gap: 16px; text-align: left">
+<img loading="lazy" decoding="async" src="assets/logo.png" alt="" style="width: 64px; height: 64px; border-radius: 50%">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 24px; font-weight: 900; letter-spacing: .14em; color: #ffffff">海奕智研科技</div>
+<div style="font-size: 11px; font-weight: 700; letter-spacing: .22em; line-height: 1.6; color: #5fe3f5">HAIYI <span style="color: #c9d1ea">INTELLIGENT RESEARCH TEAM</span></div>
+</div>
+</div>
+<p style="margin: 0; max-width: 820px; font-size: 13px; line-height: 1.8; color: #8f9bbf">HAIYI FX 為教育與學習研究用途之虛擬模擬軟體，所有資金、下單與損益皆為虛擬計算，不涉及任何真實貨幣交割、金融中介或真實帳戶連結。技術指標為歷史數據之數學計算結果，不構成任何買賣邀約、投資建議或獲利保證。</p>
+<p style="margin: 0; font-size: 13px; color: #8f9bbf">© 2026 海奕智研科技團隊</p>
+<p style="margin: 0; font-size: 13px; color: #8f9bbf">負責人 翁于彬（Ethen）</p>
+</footer>
+
+
+<div style="position: sticky; bottom: 0; z-index: 20; background: rgba(6,9,19,.92); backdrop-filter: blur(10px); border-top: 1px solid rgba(0,199,230,.3)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+<span style="font-size: 15px; color: #dfe5f6"><b style="color: #5fe3f5">基礎練習，免費開放</b>・第一批試用者招募中</span>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<a href="/learn/index.html" class="btnP" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: linear-gradient(90deg, #00C7E6, #A23BFF); color: #ffffff; font-weight: 900; text-decoration: none">免費開始練習</a>
+</div>
+</div>
+</div>
+
+</div>
+<script>
+function rail(b,dir){var s=b.closest('section'),r=s&&s.querySelector('.rail');if(r)r.scrollBy({left:dir*Math.max(240,r.clientWidth*.8),behavior:'smooth'})}
+</script>
+</body>
+</html>
