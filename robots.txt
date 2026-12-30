@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /start/
 Disallow: /login/
+Disallow: /admin/
