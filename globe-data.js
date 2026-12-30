@@ -11,5 +11,4 @@ const M={
  in:{coord:[77.21,28.61],label:[-1,-1],category:'eco',name:['印度','India'],org:['世界銀行','World Bank'],date:'2025-02-28',time:'',event:['印度長期成長情境','India’s growth scenario'],metric:['7.8%','7.8%'],unit:['世界銀行報告推估的年平均成長條件','Average annual growth required in a World Bank scenario'],fact:['世界銀行報告評估，印度若要在 2047 年達到高所得經濟體的目標，接下來 22 年需要平均每年成長 7.8%。','The World Bank estimated that achieving high-income status by 2047 would require average annual growth of 7.8% over 22 years.'],limit:['這是為達成目標推算的條件。要知道實際成長多少，必須查已發布的經濟統計。','This is a condition for reaching a goal. Actual growth has to be checked against published statistics.'],source:['世界銀行印度經濟報告新聞稿','World Bank release on India’s 2047 aspiration'],where:['新聞稿首段','Opening paragraph'],url:'https://www.worldbank.org/en/news/press-release/2025/02/28/india-accelerated-reforms-needed-to-speed-up-growth-and-achieve-high-income-status-by-2047',choices:[['未來每年都已確定會成長 7.8%。','Growth is guaranteed to be 7.8% every year.'],['7.8% 是達成目標需要的平均成長率。','7.8% is the average growth needed to meet the stated goal.']],answer:0,icon:'trend'}
 };
 const codes=Object.keys(M);
-const categories={all:['全部','All'],stock:['股票','Equities'],fx:['外匯','FX'],goods:['原物料','Commodities'],eco:['總體經濟','Economy']};
-
+const hasHub=k=>k==='tw'||k==='us';let route='home';const tr=(zh,en)=>lang==='en'?en:zh,tx=pair=>pair[lang==='en'?1:0];

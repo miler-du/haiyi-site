@@ -8,7 +8,7 @@ class Atlas {
     this.gl=this.initGL();
     if(!this.gl)this.ctx=this.canvas.getContext('2d',{alpha:true});
     this.img=new Image();this.img.onload=()=>this.prepare();this.img.onerror=()=>this.fail();
-    this.img.src='assets/earth.webp';
+    this.img.src='/assets/earth.webp';
     this.ro=new ResizeObserver(()=>{if(this.root.clientWidth)this.draw()});this.ro.observe(root);
     const g=root.querySelector('.drag');
     const fingers=new Map();let gap=0,startZ=1,multi=false;
