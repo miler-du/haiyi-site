@@ -61,6 +61,7 @@ const HAIYI_KEY = 'sb_publishable_n3_zp9pdNlda0b41yLPvWw_4PERQ6vc';
   }
   function augment() {
     const main = document.querySelector('main'); if (!main) return;
+    if (PAGE >= 4) document.title = ({4: zh() ? '市場消息' : 'Market news', 5: zh() ? '情境故事題' : 'Story scenarios', 6: zh() ? '官網控制台' : 'Site console'})[PAGE] + ' · HAIYI';
     if (PAGE === 0 && FEED?.quizzes?.length && !document.getElementById('stories')) {
       const snap = main.querySelector('.grid.four')?.closest('section');
       if (snap) snap.insertAdjacentHTML('afterend', stories());
