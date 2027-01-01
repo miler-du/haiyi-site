@@ -12,7 +12,7 @@ const PAGE=+(document.body.dataset.page||0);const I18N = {
     "lang": "繁中 / EN",
     "close": "關閉",
     "warning": "模擬學習・非投資建議",
-    "team": "© 2026 海奕智研科技團隊",
+    "team": "© 2027 海奕智研科技團隊",
     "owner": "負責人 翁于彬（Ethen）",
     "privacy": "隱私權政策",
     "terms": "服務條款",
@@ -74,7 +74,7 @@ const PAGE=+(document.body.dataset.page||0);const I18N = {
     "tour": "產品導覽",
     "full": "HAIYI FX 完整版・邀請制",
     "basic": "基礎練習・免註冊",
-    "how": "先從基礎練習熟悉圖表。完整版可用虛擬資金模擬操作，並回顧自己的紀錄。",
+    "how": "用虛擬資金一步一步練習：看 K 線、設停損、下第一筆模擬單。",
     "intro": "選一個起點，從讀懂價格到查證消息。",
     "c0": "一根 K 線告訴你什麼？",
     "c1": "同一時間為何有兩個價格？",
@@ -164,7 +164,7 @@ const PAGE=+(document.body.dataset.page||0);const I18N = {
     "lang": "EN / 繁中",
     "close": "Close",
     "warning": "Simulation for learning · Not investment advice",
-    "team": "© 2026 the HAIYI team",
+    "team": "© 2027 the HAIYI team",
     "owner": "Team lead · Ethen Weng",
     "privacy": "Privacy",
     "terms": "Terms",
@@ -226,7 +226,7 @@ const PAGE=+(document.body.dataset.page||0);const I18N = {
     "tour": "Product tour",
     "full": "HAIYI FX · By invitation",
     "basic": "Starter · No registration",
-    "how": "Start with a sample chart. The full version lets you use virtual funds and review your practice history.",
+    "how": "Practice step by step with virtual funds: read a chart, set a stop, place your first simulated order.",
     "intro": "Choose a starting point, from chart reading to checking news.",
     "c0": "What does a candle show?",
     "c1": "Why are there two prices?",
@@ -306,16 +306,16 @@ const PAGE=+(document.body.dataset.page||0);const I18N = {
   }
 },points=["6.0,6.0 35.8,7.5 65.6,28.2 95.3,30.2 125.1,49.2 154.9,68.0 184.7,60.8 214.4,46.5 244.2,48.6 274.0,52.3", "6.0,68.0 32.8,55.8 59.6,37.2 86.4,21.2 113.2,23.3 140.0,24.1 166.8,11.1 193.6,6.0 220.4,18.2 247.2,9.8 274.0,12.7", "6.0,6.9 32.8,7.6 59.6,7.6 86.4,6.0 113.2,6.8 140.0,51.9 166.8,68.0 193.6,58.4 220.4,64.1 247.2,61.1 274.0,58.1"],land=''
 const $=s=>document.querySelector(s),main=$('main'),modal=$('dialog'),files=['/','/academy/','/admin/','/admin/'],mail='mailto:ethen@haiyi-tech.com',site='/',practice=site+'start/',series=['DEXJPUS','DEXUSEU','DEXSZUS'],symbols=['USD/JPY','EUR/USD','USD/CHF'],dates=['2024-08-02','2024-09-18','2015-01-15'],times=['08:30 ET','14:00 ET','[待補]'],urls=['https://www.bls.gov/news.release/archives/empsit_08022024.htm','https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm','https://www.snb.ch/en/publications/communication/press-releases/2015/pre_20150115'],rates=[['150.06','146.98','−2.05%','2024-07-29 – 08-09'],['1.1118','1.1116','−0.02%','2024-09-11 – 09-25'],['1.0172','0.8930','−12.21%','2015-01-08 – 01-23']]
-let lang=/[?&]en(?:[=&]|$)/.test(location.search)?'en':'zh',tab=0,num=0,city=0,angle=121,selected=0,group=0,item=0,model,answer=-1
-const t=k=>I18N[lang][k],esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),T=(k,f='')=>'<span data-i18n="'+k+'" '+(f?'data-field="'+f+'"':'')+'>'+esc(t(k))+'</span>',F=(f,v)=>'<span data-field="'+f+'">'+esc(v)+'</span>',link=(n,hash='')=>files[n]+'?'+lang+hash
+let lang=/[?&]en(?:[=&]|$)/.test(location.search)||location.pathname.startsWith('/en/')?'en':'zh',tab=0,num=0,city=0,angle=121,selected=0,group=0,item=0,model,answer=-1
+const t=k=>I18N[lang][k],esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),T=(k,f='')=>'<span data-i18n="'+k+'" '+(f?'data-field="'+f+'"':'')+'>'+esc(t(k))+'</span>',F=(f,v)=>'<span data-field="'+f+'">'+esc(v)+'</span>',link=(n,hash='')=>(n===0?(lang==='en'?'/en/':'/'):files[n]+'?'+lang)+hash
 const paths=['M4 12H20M14 6L20 12L14 18','M3 6H21M3 12H15M3 18H21','M6 6L18 18M18 6L6 18','M4 4H10L12 6L14 4H20V19H14L12 21L10 19H4ZM12 6V21','M3 17L9 11L13 14L21 5M15 5H21V11','M5 3V7M5 17V21M2 7H8V17H2ZM17 2V5M14 5H20V14H14ZM17 14V21','M12 2L21 6V12Q20 19 12 22Q4 19 3 12V6ZM8 12L11 15L16 9','M3 5H21V19H3ZM3 5L12 13L21 5','M3 10A9 9 0 1 1 5 18M3 4V10H9M12 7V12L16 15','M21 12H12M21 12A9 9 0 1 1 18 5','M5 15L12 8L19 15','M5 9L12 16L19 9']
 const icon=(i=0,cl='')=>'<svg aria-hidden="true" class="'+cl+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/><circle cx="'+paths[i].split(' ')[0].slice(1)+'" cy="'+parseInt(paths[i].split(' ')[1])+'" r="1.45" fill="currentColor" stroke="none"/></svg>'
 const A=(k,u,c='',ic=false)=>'<a class="'+c+'" href="'+u+'">'+T(k)+(ic?icon():'')+'</a>',B=(k,fn,c='',ic='')=>'<button type="button" class="'+c+'" onclick="'+fn+'">'+ic+T(k)+'</button>',brand=()=>'<a class="brand" href="'+link(0)+'">HAIYI</a>',label=k=>'<div class="label">'+T(k)+'</div>',row=(s,c='')=>'<div class="row '+c+'">'+s+'</div>',start=()=>A('start',practice,'btn main',true),warning=()=>'<small>'+T('warning')+'</small>'
 function pop(k,s){modal.innerHTML=row('<h2>'+T(k)+'</h2><button aria-label="'+t('close')+'" class="close" onclick="modal.close()">'+icon(2)+'</button>')+s+'<p>'+warning()+'</p>';modal.setAttribute('aria-label',t(k));modal.showModal();modal.scrollTop=0}
-function info(k){$('nav')?.classList.remove('open');pop(k,k==='product'?'<h3>'+T('tour')+'</h3><p>'+T('how')+'</p>'+A('basic',practice,'btn main',true)+'<br>'+A('tour','/tour/','cyan',true)+'<br>'+A('full','https://miler-du.github.io/FX/?utm_source=official_site&utm_medium=menu&utm_campaign=fx_app','cyan',true):k==='about'?'<h3>'+T('jobs')+'</h3><p>'+T('who')+'</p>'+A('email',mail,'btn'):newsList()+ '<details><summary>'+T('changes')+'</summary>'+T('empty')+'</details>')}
+function info(k){$('nav')?.classList.remove('open');pop(k,k==='product'?'<h3>'+T('basic')+'</h3><p>'+T('how')+'</p>'+A('basic',practice,'btn main',true):k==='about'?'<h3>'+T('jobs')+'</h3><p>'+T('who')+'</p>'+A('email',mail,'btn'):newsList()+ '<details><summary>'+T('changes')+'</summary>'+T('empty')+'</details>')}
 function render(){
  document.documentElement.lang=lang==='zh'?'zh-Hant':'en';document.title=t(['home','academy','login','admin'][PAGE])+' · HAIYI'
- $('header').innerHTML='<div class="wrap row">'+brand()+(PAGE===3?'<div class="buttons">'+B('lang','language()')+'<b class="tag">E</b>'+T('admin')+'</div>': '<nav aria-label="'+t('menu')+'">'+B('product',"info('product')")+A('academy',link(1))+B('market',"info('market')")+B('about',"info('about')")+B('lang','language()','deskLang')+A('contact',link(0,'#partner'))+A('login',link(2),'btn')+'</nav><div class="buttons">'+B('lang','language()','lang')+'<button class="burger" aria-label="'+t('menu')+'" aria-expanded="false" onclick="this.setAttribute(\'aria-expanded\',document.querySelector(\'nav\').classList.toggle(\'open\'))">'+icon(1)+'</button></div>')+'</div>'
+ $('header').innerHTML='<div class="wrap row">'+brand()+(PAGE===3?'<div class="buttons">'+B('lang','language()')+'<b class="tag">E</b>'+T('admin')+'</div>': '<nav aria-label="'+t('menu')+'">'+B('product',"info('product')")+A('academy',link(1))+B('market',"info('market')")+B('about',"info('about')")+B('lang','language()','deskLang')+A('contact',link(0,'#partner'))+'</nav><div class="buttons">'+B('lang','language()','lang')+'<button class="burger" aria-label="'+t('menu')+'" aria-expanded="false" onclick="this.setAttribute(\'aria-expanded\',document.querySelector(\'nav\').classList.toggle(\'open\'))">'+icon(1)+'</button></div>')+'</div>'
  $('footer').innerHTML=row(brand()+warning(),'stack')+'<p>'+T('legal')+'</p><details><summary>'+T('more')+'</summary><p lang="ja" data-i18n="ja">'+t('ja')+'</p><p lang="ko" data-i18n="ko">'+t('ko')+'</p></details>'+T('team','copyright')+'　'+T('owner','owner')+'<br><a href="'+mail+'">'+F('email',mail.slice(7))+'</a>'
  main.setAttribute('aria-label',document.title)
  if(PAGE===0||PAGE===2)home()
@@ -323,13 +323,13 @@ function render(){
  if(PAGE===2)login()
  if(PAGE===3)admin()
 }
-function language(){lang=lang==='zh'?'en':'zh';render()}
+function language(){if(PAGE===0){location.href='/';return}lang=lang==='zh'?'en':'zh';render()}
 function newsList(){return [1,0,2].map(i=>row('<div><small>'+F('news.'+i+'.date',dates[i]+(i===2?'':' '+times[i]))+'</small><h3>'+T('event'+i,'news.'+i+'.title')+'</h3>'+T('body'+i,'news.'+i+'.text')+'</div><a class="cyan" data-field="news.'+i+'.url" href="'+urls[i]+'">'+T('source')+icon()+'</a>','list')).join('')}
 function snapshot(i){let [a,b,d,period]=rates[i],f='snap.'+i+'.'
  return '<article class="card">'+row('<strong style="font-size:22px">'+F(f+'symbol',symbols[i])+'</strong><b style="color:#BD89FF">'+F(f+'change',d)+'</b>')+'<small>'+F(f+'date',dates[i])+'</small><h3>'+T('event'+i,f+'title')+'</h3><svg aria-hidden="true" data-field="'+f+'series" class="chart" viewBox="0 0 280 80"><defs><linearGradient id="g'+i+'" x2="0" y2="1"><stop stop-color="#BD89FF" stop-opacity=".3"/><stop offset="1" stop-color="#BD89FF" stop-opacity="0"/></linearGradient></defs><polygon points="6,80 '+points[i]+' 274,80" fill="url(#g'+i+')"/><polyline points="'+points[i]+'" fill="none" stroke="#BD89FF" stroke-width="2.4"/></svg><div class="price">'+F(f+'before',a)+'　→　'+F(f+'rate',b)+'</div>'+(PAGE===1?'':A('quiz',link(1,'#scenario-'+i),'',true))+'<br><small>'+T('dates')+' '+F(f+'period',period)+'<br>'+T('source')+' <a data-field="'+f+'url" href="https://fred.stlouisfed.org/series/'+series[i]+'">FRED · '+series[i]+'</a><br>'+T('agency')+'<br>'+T('past')+'</small></article>'}
 function home(){
  main.innerHTML='<section class="hero"><div>'+label('hero')+'<h1>'+T('a','hero.a')+'<span class="cyan">'+T('b','hero.b')+'</span></h1><p>'+T('sub','hero.sub')+'</p><div class="buttons">'+start()+A('learn','#fx','btn')+'</div>'+warning()+' · '+T('free')+' · '+T('ready')+'</div><div class="earth">'+'<div class="earth3d"><div id="earth"><div id="sphere"><canvas aria-hidden="true"></canvas><canvas class="lines" aria-hidden="true"></canvas><button class="drag" aria-label="'+t('drag')+'"></button><div class="pins"></div><span class="loading">'+(lang==='en'?'Loading globe…':'正在載入地球影像…')+'</span><div class="atlas-error" hidden><p>'+(lang==='en'?'The globe image is unavailable right now.':'地球影像暫時無法顯示。')+'</p><button class="btn" data-act="retry">'+(lang==='en'?'Try again':'再試一次')+'</button></div></div><div class="tools"><button data-zoom="in" aria-label="+">+</button><button data-zoom="out" aria-label="−">−</button><button data-zoom="reset" aria-label="reset">◎</button></div></div></div>'+'<div class="buttons"><small>'+T('globe')+'</small>'+['tw','jp','us','uk'].map((k,i)=>B(k,'focusCity('+i+')')).join('')+'</div><small>'+T('drag')+'</small></div></section>'+
- '<section>'+label('archive')+'<h2>'+T('snap')+'</h2><div class="grid four">'+[0,1,2].map(snapshot).join('')+'<article class="card violet">'+icon(8,'art')+'<h3>'+T('replay')+'</h3><p>'+T('replayText')+'</p><span class="tag">'+T('soon')+'</span></article></div><p class="dim">'+T('note')+'</p></section><section id="fx">'+label('tour')+'<h2>'+T('why')+'</h2><div class="grid">'+[0,1,2].map(i=>'<article>'+icon(6-i,'cyan')+'<h3>'+T('why'+i)+'</h3>'+T('w'+i,'why.'+i)+'</article>').join('')+'</div><p>'+A('full','https://miler-du.github.io/FX/?utm_source=official_site&utm_medium=home&utm_campaign=fx_app','cyan',true)+'</p></section><section><h2>'+T('academy')+'</h2><div class="grid">'+['concept','scenario','practice'].map((k,i)=>'<a class="card row" href="'+link(1,'#'+k)+'">'+icon(i+3,'cyan')+'<div><h3>'+T('t'+i)+'</h3>'+T('d'+i)+'</div>'+icon()+'</a>').join('')+'</div></section><section>'+row('<h2>'+T('news')+'</h2>', '') .replace('</div>',B('all',"info('market')",'cyan',icon())+'</div>')+T('demo')+newsList()+'</section><section id="partner" class="row stack"><div><h2>'+T('partner')+'</h2>'+T('partners','partner.copy')+'</div>'+A('email',mail,'btn main')+'</section>'
+ '<section>'+label('archive')+'<h2>'+T('snap')+'</h2><div class="grid four">'+[0,1,2].map(snapshot).join('')+'<article class="card violet">'+icon(8,'art')+'<h3>'+T('replay')+'</h3><p>'+T('replayText')+'</p><span class="tag">'+T('soon')+'</span></article></div><p class="dim">'+T('note')+'</p></section><section id="fx">'+label('tour')+'<h2>'+T('why')+'</h2><div class="grid">'+[0,1,2].map(i=>'<article>'+icon(6-i,'cyan')+'<h3>'+T('why'+i)+'</h3>'+T('w'+i,'why.'+i)+'</article>').join('')+'</div></section><section><h2>'+T('academy')+'</h2><div class="grid">'+['concept','scenario','practice'].map((k,i)=>'<a class="card row" href="'+link(1,'#'+k)+'">'+icon(i+3,'cyan')+'<div><h3>'+T('t'+i)+'</h3>'+T('d'+i)+'</div>'+icon()+'</a>').join('')+'</div></section><section>'+row('<h2>'+T('news')+'</h2>', '') .replace('</div>',B('all',"info('market')",'cyan',icon())+'</div>')+T('demo')+newsList()+'</section><section id="partner" class="row stack"><div><h2>'+T('partner')+'</h2>'+T('partners','partner.copy')+'</div>'+A('email',mail,'btn main')+'</section>'
  if(typeof Atlas!=='undefined'&&$('#sphere')){window.atlas3d=new Atlas($('#sphere'),id=>{let i=['tw','jp','us','gb'].indexOf(id);document.querySelectorAll('.earth > .buttons button').forEach((b,n)=>b.setAttribute('aria-pressed',n===i))});document.querySelectorAll('.earth3d [data-zoom]').forEach(b=>b.onclick=()=>atlas3d.change(b.dataset.zoom));focusCity(city)}
 }
 function focusCity(i){city=i;document.querySelectorAll('.earth > .buttons button').forEach((b,n)=>b.setAttribute('aria-pressed',n===i));if(window.atlas3d)atlas3d.select(['tw','jp','us','gb'][i])}

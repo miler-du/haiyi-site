@@ -1,0 +1,65 @@
+/* 官網原本的 3D 地球樣式 */
+.earth3d{--bg:#060913;--ice:#52e5fd;--line:#253043;--hero:min(560px,92vw);position:relative;width:100%;max-width:620px;margin:0 auto;aspect-ratio:1}
+.earth3d #earth{position:absolute;right:-2.7%;width:56%;top:50%;transform:translateY(-50%);height:min(100%,850px);display:grid;place-items:center;isolation:isolate}
+.earth3d #earth:before{content:"";position:absolute;inset:-18% -20%;background:radial-gradient(ellipse at 53% 46%,#0729548c 16%,#081b3c70 38%,transparent 68%);z-index:-1;pointer-events:none}
+.earth3d #sphere{position:absolute;width:min(100%,var(--hero)*1.12);aspect-ratio:1;left:48%;top:49.4%;transform:translate(-50%,-50%);isolation:isolate}
+.earth3d #sphere:before{content:"";border-radius:50%;width:var(--size,82.4%);height:var(--size,82.4%);top:50%;left:50%;transform:translate(-50%,-50%);position:absolute;box-shadow:-10px -9px 55px #277cff46,-3px -1px 16px #22a6ff65,22px 19px 80px #403ae832;pointer-events:none}
+.earth3d canvas,.earth3d .pins{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+.earth3d .drag{position:absolute;inset:8.8%;border-radius:50%;cursor:grab;touch-action:none;user-select:none}
+.earth3d .drag:active{cursor:grabbing}
+.earth3d .pin{width:44px;height:44px;display:grid;place-items:center;pointer-events:auto;position:absolute;transform:translate(-50%,-50%)!important;cursor:pointer;--leg:29px;--lift:21px;--arm:17px;--offset:35px}
+.earth3d .pin i{background:#f3fbff;width:8px;height:8px;border-radius:50%;box-shadow:0 0 0 3px #0fc9ed90,0 0 10px 5px #1cbcf2ba;transition:box-shadow .2s}
+.earth3d .pin span{position:absolute;top:calc(50% + var(--lift));left:calc(50% + var(--offset));transform:translateY(-50%);color:#eefaff;font-weight:600;white-space:nowrap;font-size:14px;letter-spacing:.05em;padding:3px 10px;border-radius:4px;border:1px solid #779ecc77;background:#071630e8;box-shadow:0 2px 8px #01081b80}
+.earth3d .pin:before,.earth3d .pin:after{content:"";height:1px;background:#a7ddfdc4;position:absolute;top:50%;left:50%;transform-origin:left;transform:rotate(45deg);width:var(--leg);z-index:-1}
+.earth3d .pin:after{top:calc(50% + var(--lift));left:calc(50% + var(--lift));transform:none;width:var(--arm)}
+.earth3d .pin.to-left:before{transform:rotate(135deg)}
+.earth3d .pin.to-left span{right:calc(50% + var(--offset));left:auto}
+.earth3d .pin.to-left:after{left:auto;right:calc(50% + var(--lift))}
+.earth3d .pin.above:before{transform:rotate(-45deg)}
+.earth3d .pin.above.to-left:before{transform:rotate(-135deg)}
+.earth3d .pin.above span,.earth3d .pin.above:after{top:calc(50% - var(--lift))}
+.earth3d .pin.focus-pin,.earth3d .pin:hover,.earth3d .pin:focus-visible{z-index:2}
+.earth3d .pin:is(.focus-pin,.earth3d :hover,.earth3d :focus-visible) i{width:10px;height:10px;box-shadow:0 0 0 4px #00e1fa,0 0 0 11px #00cef332,0 0 0 12px #27eeffac,0 0 16px 9px #00c8ffd9}
+.earth3d .pin:is(.focus-pin,.earth3d :hover,.earth3d :focus-visible) span{color:#6eefef;border-color:#2be1f3;background:#072436}
+.earth3d .tools{position:absolute;bottom:7%;right:-1%;display:grid;border:1px solid #394961;border-radius:5px;background:#0b1424e8}
+.earth3d .tools button,.earth3d .paging button{width:40px;height:40px;display:grid;place-items:center}
+.earth3d .tools button+button{border-top:1px solid #2b3b51}
+.earth3d .tools button:hover,.earth3d .paging button:hover{background:#153049}
+.earth3d .loading,.earth3d .atlas-error{position:absolute;left:50%;top:65%;transform:translate(-50%,-50%);color:var(--ice);white-space:nowrap}
+.earth3d .atlas-error{top:50%;background:var(--bg);padding:20px}
+.earth3d .atlas-error .btn{display:inline-flex;margin-top:10px;font-size:14px}
+.earth3d .ready .loading,.earth3d .offline .loading,.earth3d .offline .drag,.earth3d .offline .pins{display:none}
+.earth3d body[data-view=markets] #sphere{width:min(92%,var(--hero))}
+@media(max-width:1250px){.earth3d .tools{bottom:5%}
+.earth3d .pin{--leg:23px;--lift:16px;--arm:12px;--offset:28px}}
+@media(max-width:1050px){.earth3d .pin span{font-size:13px;padding:3px 7px}}
+@media(max-width:930px){.earth3d .tools{display:flex;bottom:2%;right:5%}
+.earth3d .tools button+button{border-left:1px solid var(--line);border-top:0}
+.earth3d .pin{--leg:18px;--lift:13px;--arm:8px;--offset:20px}}
+@media(max-width:810px) and (orientation:portrait),(max-width:740px){.earth3d #earth{position:relative;inset:auto;transform:none;width:100%;height:calc(min(98vw,510px) + 24px);margin:-12px 0 8px}
+.earth3d #sphere,.earth3d body[data-view=markets] #sphere{width:min(98vw,510px);left:50%;top:47%}
+.earth3d .tools{bottom:2%;right:6%}
+.earth3d .tools button{width:44px;height:44px}}
+@media(max-width:590px){.earth3d #earth{height:calc(99vw + 29px);margin-top:-3px}
+.earth3d #sphere,.earth3d body[data-view=markets] #sphere{width:102vw;top:45%}
+.earth3d .tools{right:0;bottom:1%}
+.earth3d .pin span{font-size:12px;padding:3px 6px}
+.earth3d .pin:is(.focus-pin,.earth3d :hover,.earth3d :focus-visible) i{width:8px;height:8px}}
+@media(max-width:370px){.earth3d .pin span{font-size:11px}
+.earth3d .tools button{width:39px}}
+.earth3d #sphere.magnified canvas{clip-path:circle(49.5% at 50% 50%)}
+.earth3d #sphere.magnified:before{outline:1px solid #57adcaaa}
+@media(max-width:590px){.earth3d .drag{touch-action:pan-y pinch-zoom}
+.earth3d .tools{right:-2%}
+.earth3d .pin span{letter-spacing:.01em}
+.earth3d .pin{--offset:19px}}
+@media(max-width:370px){.earth3d :lang(en) .pin span{font-size:10px}}
+.earth3d #earth{position:absolute;inset:0;right:auto;top:auto;width:100%;height:100%;transform:none}
+.earth3d #sphere{width:100%}
+.earth3d button{min-height:0;padding:0;border-radius:0;font-size:inherit}
+.earth3d .pin{width:44px;height:44px;min-height:44px}
+.earth3d .tools{position:absolute;right:0;bottom:4%;display:grid;gap:6px;z-index:3}
+.earth3d .tools button{width:40px;height:40px;border:1px solid #35465f;border-radius:10px;background:#071630cc;color:#dfefff;font-size:18px}
+.earth3d .loading{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#99abc1;font-size:14px}
+.earth3d #sphere.ready .loading{display:none}
+.earth3d [hidden]{display:none!important}
