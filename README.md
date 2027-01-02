@@ -18,5 +18,10 @@
 ## v7 首頁（2027-01-02）
 - 首頁改為 index.html 單一檔案（開場片布幕、主標題、3D 地球與經緯轉盤、便利貼桌面），素材在 /home/。英文版沿用原本的首頁，在 /en/。
 - 新手練習和教學筆記連到 https://miler-du.github.io/haiyi-fx-beginner/ （最新版）。FX 完整版暫時不放連結。
-- 背景音樂先關閉（index.html 的 MUSIC=false），商用授權確認後才打開。
+- 背景音樂：/home/music.mp3。2027-01-02 Ethen 決定先使用；Google 若公布限制，把 index.html 的 MUSIC 改成 false，並移除 /m/index.html 的聲音鍵。
 - 一步退回：revert 這個 commit。
+
+## 手機專用首頁（2027-01-02）
+- /m/index.html。伺服器（Worker haiyi-site）依瀏覽器判斷，手機開 / 會拿到這一頁，網址不變。
+- 直式開場片 /m/film-v1.mp4；素材改版時換檔名（媒體快取一天）。
+- 規則：離開畫面就停止更新；不用模糊濾鏡與混合模式。

@@ -107,7 +107,7 @@ addEventListener('scroll',scroll,{passive:true});addEventListener('resize',size)
 (function loop(){if(vis)paint();requestAnimationFrame(loop)})();sync();
 
 /* ---------- 背景音樂：120 拍、一小節 2 秒，影片 16 秒正好 8 小節，所以影片每次重播都還在拍子上 ---------- */
-const MUSIC=false; // 音樂商用授權確認後改成 true，並放入 /home/music.mp3
+const MUSIC=true; // 2027-01-02 Ethen 決定先使用；Google 若公布限制再更換
 (()=>{if(!MUSIC){$('#snd').remove();return}$('#bgm').src='/home/music.mp3';const a=$('#bgm'),b=$('#snd'),tip=b.querySelector('span');let on=false,fade=0;const mem=v=>{try{if(v===undefined)return localStorage.getItem('haiyi-sound');localStorage.setItem('haiyi-sound',v)}catch{}};
 const ui=()=>{b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'關閉背景音樂':'開啟背景音樂')};
 const ramp=(to,cb)=>{clearInterval(fade);fade=setInterval(()=>{const d=to-a.volume;if(Math.abs(d)<.03){a.volume=to;clearInterval(fade);cb&&cb()}else a.volume=cl(a.volume+Math.sign(d)*.03,0,1)},30)};

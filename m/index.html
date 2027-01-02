@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HAIYI｜看懂市場，先看懂風險</title>
+<meta name="description" content="HAIYI：外匯與黃金的模擬練習。用虛擬資金和示範行情，從第一根 K 線開始學會衡量風險。模擬學習，非投資建議。">
+<link rel="canonical" href="https://haiyi-tech.com/"><link rel="icon" href="/tour/assets/logo.png"><link rel="apple-touch-icon" href="/tour/assets/logo.png"><meta name="theme-color" content="#060913">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HAIYI"><meta property="og:title" content="HAIYI｜看懂市場，先看懂風險"><meta property="og:description" content="外匯與黃金的模擬練習。虛擬資金、示範行情，免註冊。"><meta property="og:url" content="https://haiyi-tech.com/"><meta property="og:image" content="https://haiyi-tech.com/home/og.jpg">
+<link rel="preload" as="image" href="/m/poster-v1.jpg">
+<style>
+:root{--bg:#060913;--s1:#0B1424;--s2:#111E33;--ln:#253043;--c:#00C7E6;--c2:#52E5FD;--v:#A23BFF;--t:#F4F8FF;--t2:#C1CCDC;--t3:#99ABC1;--dock:calc(66px + env(safe-area-inset-bottom));--pad:20px}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{color:var(--t);font:400 16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;padding-bottom:var(--dock);overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2{line-height:1.22;letter-spacing:.01em;font-weight:800;text-wrap:balance}h2{font-size:31px}
+:focus-visible{outline:2px solid var(--c2);outline-offset:3px;border-radius:8px}
+.top{position:fixed;z-index:30;left:0;right:0;top:0;padding:calc(10px + env(safe-area-inset-top)) 14px 0 16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.top::before{content:"";position:absolute;z-index:-1;inset:0 0 -26px;background:linear-gradient(#060913 30%,#06091300);opacity:.92;pointer-events:none}.top>*{pointer-events:auto}.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.2em;font-size:15px;text-shadow:0 1px 8px #000a}.brand img{width:30px;height:auto;display:block}
+.snd{display:flex;align-items:center;gap:8px;height:44px;padding:0 15px 0 10px;border-radius:22px;background:#0B1424e6;border:1px solid #33445f;font-size:14px;font-weight:700}.snd svg{width:26px;height:26px}.snd[aria-pressed=true]{padding:0 9px}.snd[aria-pressed=true] span{display:none}.snd .w{opacity:0}.snd[aria-pressed=true] .w{opacity:1}.snd[aria-pressed=true] .x{display:none}
+.snd[aria-pressed=true] .w{animation:wv 1s infinite}.snd .w+.w{animation-delay:.12s!important}@keyframes wv{0%{opacity:1}100%{opacity:.35}}
+/* 布幕：影片往上捲走，底下的主標題原地不動。只用定位，不用程式 */
+.cur{height:200svh;position:relative}.ttl{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:70px var(--pad) var(--dock);overflow:hidden}
+.film{position:relative;z-index:2;height:100svh;margin-top:-100svh;background:#04060c;overflow:hidden}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film::after{content:"";position:absolute;inset:auto 0 0;height:62%;background:linear-gradient(#04060c00,#04060cb8 52%,#04060cf2);pointer-events:none}
+.fx{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:calc(var(--dock) + 18px)}
+.say{font-size:25px;font-weight:800;line-height:1.35;min-height:2.7em;display:flex;align-items:flex-end;transition:opacity .35s;text-wrap:balance}
+.fx p.l{color:var(--t2);margin:8px 0 16px;font-size:16px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:16px;background:var(--c);color:#03121a;font-weight:800;font-size:18px}.btn:active{background:var(--c2)}.btn.g{background:none;border:1px solid #3a4d6c;color:var(--t)}
+/* 主標題與探照燈：兩張圖反向移動，只動位置，不重畫 */
+.lamp{position:absolute;left:50%;top:44%;width:330px;height:297px;margin:-148px 0 0 -165px}.lamp>img{position:absolute;inset:0;width:100%;height:100%;opacity:.1}
+.lamp div{position:absolute;left:50%;top:50%;width:190px;height:190px;margin:-95px;border-radius:50%;overflow:hidden;will-change:transform}
+.lamp div::after{content:"";position:absolute;inset:-1px;background:radial-gradient(circle,#06091300 32%,#060913 70%)}
+.lamp div img{position:absolute;left:50%;top:50%;width:330px;height:297px;margin:-148px 0 0 -165px;will-change:transform;opacity:.62}
+.play .lamp div{animation:lx 9s ease-in-out infinite alternate}.play .lamp div img{animation:lxi 9s ease-in-out infinite alternate}
+@keyframes lx{0%{transform:translate(-95px,-60px)}35%{transform:translate(40px,-35px)}65%{transform:translate(85px,55px)}100%{transform:translate(-60px,65px)}}
+@keyframes lxi{0%{transform:translate(95px,60px)}35%{transform:translate(-40px,35px)}65%{transform:translate(-85px,-55px)}100%{transform:translate(60px,-65px)}}
+.ttl h1{position:relative;font-size:clamp(44px,13.4vw,60px);font-weight:900}.ttl h1 span{display:block}.ttl h1 span+span{color:var(--c2)}.ttl p{position:relative;color:var(--t2);margin:18px 0 0;max-width:22em;font-size:17px}
+main{overflow-x:clip}section.b{padding:84px var(--pad) 0}.sub{color:var(--t2);margin-top:8px}
+/* 地球：直接用手指轉 */
+#earth{padding:70px 0 0;overflow:hidden}#earth .hd{padding:0 var(--pad)}
+.orb{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none;margin-top:14px;cursor:grab}
+.orb canvas{display:block;width:min(118vw,60svh,560px);aspect-ratio:1;margin:0 auto 0 50%;transform:translateX(-50%)}
+.pt{position:absolute;left:0;top:0;width:10px;height:10px;margin:-5px;border-radius:50%;background:#dffaff;border:2px solid var(--c);will-change:transform}.pt.on{width:20px;height:20px;margin:-10px;background:var(--c2);border:4px solid #0a3a48}
+.dial{position:relative;height:150px;margin-top:-96px;background:linear-gradient(#06091300,#060913 42%)}
+.dial b{position:absolute;left:50%;top:50%;width:160px;margin:-32px 0 0 -80px;text-align:center;font-size:42px;line-height:64px;font-weight:900;white-space:nowrap;will-change:transform}
+.dial i{position:absolute;left:50%;top:50%;width:196px;height:104px;margin:-52px 0 0 -98px;border-radius:52px;border:2px solid #52e5fd99;background:linear-gradient(#52e5fd24,#52e5fd05 45%,#a23bff1f)}
+.fact{padding:14px var(--pad) 0;min-height:176px}.fact h3{font-size:16px;font-weight:700}.fact strong{display:block;font-size:40px;line-height:1.3;font-weight:900;color:var(--c2);font-variant-numeric:tabular-nums}.fact small{display:block;color:var(--t3);font-size:14px;margin-top:4px}.fact a{color:var(--c2);display:inline-flex;min-height:44px;align-items:center;font-size:15px;font-weight:700}
+/* 桌面：兩欄，抓標題就能搬 */
+.seg{display:flex;margin-top:18px;background:var(--s1);border:1px solid var(--ln);border-radius:14px;padding:4px}.seg button{flex:1;min-height:44px;border-radius:10px;color:var(--t2);font-weight:700}.seg button[aria-pressed=true]{background:var(--s2);color:var(--t);box-shadow:inset 0 0 0 1px #3a4d6c}
+.bd{position:relative;margin-top:12px}.tl{position:absolute;left:0;top:0;border-radius:18px;background:var(--s1);border:1px solid var(--ln);overflow:hidden;transition:transform .3s cubic-bezier(.2,.9,.3,1);will-change:transform;display:flex;flex-direction:column}
+.tl.up{transition:none;z-index:5;border-color:var(--c2);background:var(--s2)}.tl header{flex:none;height:46px;display:flex;align-items:center;gap:9px;padding-left:13px;font-weight:700;font-size:15px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;white-space:nowrap}.tl header svg{flex:none;width:12px;color:#7186a3}.tl header button{margin-left:auto;width:46px;height:46px;display:grid;place-items:center;color:var(--t3)}.tl header button svg{width:18px;color:inherit}
+.tl .in{flex:1;min-height:0;position:relative;padding:0 13px 11px}.tl canvas{position:absolute;inset:0;width:100%;height:100%}
+.q{display:flex;justify-content:space-between;font-size:14px;line-height:27px;font-variant-numeric:tabular-nums}.q b{font-weight:600;color:var(--t2)}.u{color:#35e6c0}.d{color:#bb95ff}
+.g{display:flex;gap:10px;height:100%;align-items:center;justify-content:space-around;text-align:center;font-size:13px;color:var(--t3);line-height:1.4}.g svg{width:66px;display:block;margin:0 auto 2px}.g text{font-size:19px;font-weight:800;fill:var(--t)}.tl:not(.w2) .g>div:nth-child(n+2){display:none}
+.se{display:grid;grid-template-columns:auto auto 1fr;gap:0 9px;font-size:14px;line-height:27px;align-items:center;font-variant-numeric:tabular-nums}.se em{font-style:normal;color:var(--t3);font-size:13px;text-align:right}.se .on{color:var(--c2);font-weight:700}
+.qz{font-size:15px;line-height:1.5}.qz div{display:flex;gap:8px;margin-top:10px}.qz button{flex:1;min-height:44px;border-radius:12px;border:1px solid #3a4d6c;font-weight:700}.qz button.ok{background:var(--c);color:#03121a;border-color:var(--c)}.qz button.no{opacity:.45}.qz p{color:var(--t2);margin-top:8px;font-size:14px}
+.fine{color:var(--t3);font-size:14px;margin-top:12px}
+/* 情境題與入口 */
+.ep{display:block;margin-top:20px;border-radius:24px;background:#F3E6CF;color:#2a1d10;padding:22px 20px 20px;position:relative;overflow:hidden}.ep img{width:78%;max-width:300px;height:auto;display:block;margin:0 auto -4px}.ep h3{font-size:27px;line-height:1.3;font-weight:900}.ep span{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;background:#2a1d10;color:#fff;font-weight:800;margin-top:12px}
+.rows{margin-top:26px;border-top:1px solid var(--ln)}.rows a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:82px;border-bottom:1px solid var(--ln);padding:12px 0}.rows b{display:block;font-size:19px}.rows small{display:block;color:var(--t3);font-size:15px;line-height:1.5}.rows svg{width:20px;flex:none;color:var(--c2)}
+footer{padding:64px var(--pad) 34px;color:var(--t2);font-size:15px}footer>b{display:block;color:var(--t);font-size:22px;line-height:1.4;margin-bottom:12px}footer p{margin-top:12px}footer .lk a{display:flex;min-height:46px;align-items:center;color:var(--c2);font-weight:700}footer .fn{color:var(--t3);font-size:13px}
+/* 底部選單：拇指構得到 */
+.dock{position:fixed;z-index:30;left:0;right:0;bottom:0;height:var(--dock);padding:0 6px env(safe-area-inset-bottom);background:#080E1B;border-top:1px solid var(--ln);display:grid;grid-template-columns:repeat(5,1fr)}
+.dock a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:600;color:var(--t2);line-height:1.2}.dock svg{width:25px;height:25px}.dock .go{color:var(--c2);font-weight:800}.dock .go i{display:grid;place-items:center;width:52px;height:38px;border-radius:19px;background:var(--c);color:#03121a;margin-top:-4px}
+@media(min-width:600px){section.b,#earth .hd,.fact,footer,.ttl,.fx{max-width:600px;margin-left:auto;margin-right:auto}.fx{left:0;right:0;padding:0 var(--pad)}.orb{max-width:600px;margin-left:auto;margin-right:auto}.ttl{max-width:none;padding-left:max(var(--pad),calc((100vw - 560px)/2))}}
+@media(max-height:520px){.say{min-height:0;font-size:20px}.fx p.l{display:none}.fx .btn{margin-top:10px;max-width:280px}.ttl h1{font-size:38px}.ttl h1 span{display:inline}.ttl p{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="top"><a class="brand" href="#top"><img src="/m/logo-m.webp" alt="" width="30" height="27">HAIYI</a>
+<button class="snd" id="snd" aria-pressed="false" aria-label="開啟背景音樂"><svg viewBox="0 0 98 98" aria-hidden="true"><defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7FAFF"/><stop offset=".48" stop-color="#C3D0E2"/><stop offset="1" stop-color="#8397B5"/></linearGradient></defs><path d="M10 40.5 21 33.5V62.5L10 69.5Z" fill="url(#m)"/><path fill-rule="evenodd" d="M25.5 33 55 12V86L25.5 65ZM33.5 37.4V60.6L47 70.4V27.6Z" fill="url(#m)"/><path d="M37.5 43.5 43 39.6V54.5L37.5 58.4Z" fill="url(#m)"/><g class="w"><path class="w1" d="M62 35.5 69 42.5V55.5L62 62.5" fill="none" stroke="#00C7E6" stroke-width="4.6" stroke-linejoin="miter" stroke-linecap="butt"/><circle class="n1" cx="62" cy="35.5" r="3.6" fill="#00C7E6"/></g><g class="w"><path class="w2" d="M71.5 23.4 82.5 34.4V63.6L71.5 74.6" fill="none" stroke="#A23BFF" stroke-width="4.6"/><circle class="n2" cx="69" cy="20.9" r="4.1" fill="none" stroke="#A23BFF" stroke-width="3.4"/><circle class="n2" cx="69" cy="77.1" r="4.1" fill="none" stroke="#A23BFF" stroke-width="3.4"/></g><path class="x" d="M66 40L82 58M82 40L66 58" stroke="#99ABC1" stroke-width="5" stroke-linecap="round"/></svg><span>開音樂</span></button></div>
+
+<main id="top">
+<div class="cur">
+ <div class="ttl" id="ttl"><div class="lamp" aria-hidden="true"><img src="/m/logo-m.webp" alt=""><div><img src="/m/logo-m.webp" alt=""></div></div>
+  <h1><span>看懂市場，</span><span>先看懂風險。</span></h1><p>行情是示範行情，資金是虛擬資金。做錯了，可以重來。</p></div>
+ <div class="film" id="film"><video id="cv" poster="/m/poster-v1.jpg" muted playsinline loop autoplay preload="auto" aria-label="開場影片：深夜有人在看盤，鏡頭衝進 K 線，映進眼睛裡，再到夜裡開車，最後看見台北 101"><source src="/m/film-v1.mp4" type="video/mp4"></video>
+  <div class="fx"><p class="say" id="say"></p><p class="l">外匯與黃金的模擬練習。虛擬資金，免註冊。</p><a class="btn" href="https://miler-du.github.io/haiyi-fx-beginner/?utm_source=official_site&utm_medium=m_film&utm_campaign=home">免費開始練習</a></div></div>
+</div>
+
+<section id="earth"><div class="hd"><h2>用手指，<br>轉到那個市場。</h2></div>
+ <div class="orb" id="orb" role="slider" tabindex="0" aria-label="選擇市場" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1"><canvas></canvas><div id="pts"></div><div class="dial" id="dial"><i></i></div></div>
+ <div class="fact" id="fact" aria-live="polite"></div></section>
+
+<section class="b" id="desk"><h2>你的桌面，你來排。</h2><p class="sub">抓住標題拖走，按右上角換大小。其他的會自己讓位。</p>
+ <div class="seg"><button data-p="0" aria-pressed="true">看盤</button><button data-p="1" aria-pressed="false">顧風險</button></div>
+ <div class="bd" id="bd"></div><p class="fine">示範行情・虛擬資金</p></section>
+
+<section class="b" id="ep"><h2>先別急著下單，<br>先賣一個便當。</h2>
+ <a class="ep" href="/story/"><h3>美元變便宜，<br>雞腿飯還漲五塊？</h3><img src="/m/bento-m.webp" alt="雞腿便當" width="560" height="512" loading="lazy"><span>換你定價</span></a>
+ <div class="rows"><a href="https://miler-du.github.io/haiyi-fx-beginner/?utm_source=official_site&utm_medium=m_entry&utm_campaign=home"><div><b>新手練習</b><small>下第一筆模擬單，先設停損再送出。</small></div><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a><a href="https://miler-du.github.io/haiyi-fx-beginner/learn.html?utm_source=official_site&utm_medium=m_entry&utm_campaign=home"><div><b>教學筆記</b><small>從第一根 K 線開始，一次只學一件事。</small></div><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a><a href="/news/"><div><b>市場消息</b><small>發生了什麼事，附上資料來源。</small></div><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div></section>
+</main>
+
+<footer id="partner"><b>HAIYI 不給答案，<br>給的是看懂市場的方法。</b><p>HAIYI 是海奕智研科技團隊的獨立開發作品，負責人翁于彬（Ethen）。我們想讓更多台灣人在碰真錢之前，先看懂外匯和風險。</p>
+<p class="lk"><a href="https://www.instagram.com/ethen_vale/" target="_blank" rel="noopener">IG 開發日誌 @ethen_vale</a><a href="mailto:ethen@haiyi-tech.com">ethen@haiyi-tech.com</a><a href="/en/">English</a></p><p>哪裡看不懂、哪裡壞掉，直接在 IG 告訴我。</p>
+<p class="fn">本頁行情皆為示範行情，資金為虛擬資金，不連接真實交易，也不提供投資建議。限年滿 18 歲。網站還在持續修改。© 2027 海奕智研科技團隊</p></footer>
+
+<nav class="dock" aria-label="主選單">
+<a href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v8h-5v-5H9v5H4z"/><circle cx="12" cy="10" r="1.1" fill="currentColor"/></svg>首頁</a>
+<a href="https://miler-du.github.io/haiyi-fx-beginner/learn.html?utm_source=official_site&utm_medium=m_dock&utm_campaign=home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6zM9.5 8h5M9.5 12h5"/><path d="M9.5 16h2.2"/><circle cx="14" cy="16" r="1.1" fill="currentColor"/></svg>筆記</a>
+<a class="go" href="https://miler-du.github.io/haiyi-fx-beginner/?utm_source=official_site&utm_medium=m_dock&utm_campaign=home"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v3M7 15v4M5 7h4v8H5zM16.500 3v5M16.500 16v5M14.500 8h4v8h-4z"/></svg></i>練習</a>
+<a href="/story/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7M12 14L5 9V5M12 14l7-5V5"/><circle cx="5" cy="4" r="1.500"/><circle cx="19" cy="4" r="1.500"/></svg>情境題</a>
+<a href="/news/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 01-2-2zM17 9h3v8a2 2 0 01-2 2M7.500 9h6M7.500 13h6"/></svg>消息</a></nav>
+<audio id="bgm" loop preload="none" src="/home/music.mp3"></audio>
+<script>
+(()=>{'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cl=(x,a,b)=>Math.min(b,Math.max(a,x)),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// 看得到才動：離開畫面就停
+const see=(el,cb,m='0px')=>new IntersectionObserver(e=>cb(e[e.length-1].isIntersecting),{rootMargin:m}).observe(el);
+
+/* ---------- 影片與故事字幕 ---------- */
+const cv=$('#cv'),say=$('#say'),TALE=[[0,3.8,'夜深了，他還沒睡。'],[3.9,5.9,'每一次起伏，都在催他決定。'],[6.2,9.8,'他看見機會，也看見了風險。'],[10,11.9,'衝出去之前，先想好怎麼停。'],[12.2,15.8,'台北。故事從這裡開始。']];
+let vis=true;const play=()=>{if(vis&&!document.hidden&&!RM){if(cv.paused)cv.play().catch(()=>{})}else if(!cv.paused)cv.pause()};cv.muted=true;
+cv.addEventListener('timeupdate',()=>{const t=cv.currentTime,s=TALE.find(q=>t>=q[0]&&t<q[1]),x=s?s[2]:'';if(x!==say.dataset.t){say.dataset.t=x;say.style.opacity=0;setTimeout(()=>{if(say.dataset.t===x&&x){say.textContent=x;say.style.opacity=1}},say.textContent?220:0)}});
+say.textContent=TALE[0][2];say.dataset.t=TALE[0][2];see($('#film'),v=>{vis=v;play()});see($('#ttl'),v=>$('#ttl').classList.toggle('play',v));
+
+/* ---------- 音樂：手機規定要先碰一下才能出聲 ---------- */
+const a=$('#bgm'),sb=$('#snd');let on=false;const mem=v=>{try{if(v===undefined)return localStorage.getItem('haiyi-sound');localStorage.setItem('haiyi-sound',v)}catch{}};
+const ui=()=>{sb.setAttribute('aria-pressed',on);sb.setAttribute('aria-label',on?'關閉背景音樂':'開啟背景音樂')};
+const sound=async v=>{on=v;ui();if(!v){a.pause();return}try{a.volume=.55;if(!a.currentTime&&!cv.paused)a.currentTime=cv.currentTime;await a.play();if(!on)a.pause()}catch{on=false;ui()}};
+sb.onclick=e=>{e.stopPropagation();off();sound(!on);mem(on?'on':'off');play()};
+const first=e=>{play();if(e.target.closest&&e.target.closest('#snd,a'))return;off();if(mem()!=='off')sound(true)};const off=()=>removeEventListener('click',first,true);addEventListener('click',first,true);
+let was=false;document.addEventListener('visibilitychange',()=>{play();if(document.hidden){was=on&&!a.paused;a.pause()}else if(was&&on)a.play().catch(()=>{on=false;ui()})});addEventListener('pagehide',()=>a.pause());addEventListener('pageshow',play);
+
+/* ---------- 地球：手指左右滑，停在最近的市場 ---------- */
+const MK={"tw":{"c":[121.56,25.04],"n":"台灣","e":"台積電月營收","m":"35.9%","u":"2025 年 1 月合併營收年增率","d":"2025-02-10","o":"台積電","url":"https://pr.tsmc.com/chinese/news/3204"},"jp":{"c":[139.7,35.68],"n":"日本","e":"日本銀行政策會議","m":"約 0.5%","u":"無擔保隔夜拆款利率引導目標","d":"2025-01-24","o":"日本銀行","url":"https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2025/k250124a.pdf"},"au":{"c":[149.13,-35.28],"n":"澳洲","e":"黃金出口價格指數","m":"+19.5%","u":"2025 年第四季非貨幣用黃金出口價格季變動","d":"2026-01-29","o":"澳洲統計局","url":"https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/international-trade-price-indexes-australia/dec-2025"},"us":{"c":[-77.04,38.9],"n":"美國","e":"聯準會利率決議","m":"4.25–4.50%","u":"當次聯邦基金利率目標區間","d":"2025-01-29","o":"聯準會","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm"},"gb":{"c":[-0.128,51.51],"n":"英國","e":"英國基準利率決議","m":"4.5%","u":"2025 年 2 月會議後的基準利率","d":"2025-02-06","o":"英格蘭銀行","url":"https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2025/february-2025"},"in":{"c":[77.21,28.61],"n":"印度","e":"印度長期成長情境","m":"7.8%","u":"世界銀行報告推估的年平均成長條件","d":"2025-02-28","o":"世界銀行","url":"https://www.worldbank.org/en/news/press-release/2025/02/28/india-accelerated-reforms-needed-to-speed-up-growth-and-achieve-high-income-status-by-2047"},"sg":{"c":[103.82,1.35],"n":"新加坡","e":"新加坡匯率政策","m":"S$NEER","u":"新加坡元名目有效匯率政策區間","d":"2025-01-24","o":"新加坡金融管理局","url":"https://www.mas.gov.sg/news/monetary-policy-statements/2025/mas-monetary-policy-statement-24jan25"}},O=['tw','jp','au','us','gb','in','sg'],N=7;
+(()=>{const orb=$('#orb'),c=orb.querySelector('canvas'),fact=$('#fact'),dial=$('#dial'),pts=$('#pts');let gl,loc,ready=false,v=0,vel=0,raf=0,drag=null,shown=-1,W=0,X0=0,near=false;
+ const LON=[];{let p=0;O.forEach((k,i)=>{let l=MK[k].c[0];if(i)while(l<p)l+=360;LON.push(l);p=l})}
+ const nm=O.map((k,i)=>{const b=document.createElement('b');b.textContent=MK[k].n;b.setAttribute('aria-hidden','true');dial.append(b);return b}),pt=O.map(()=>{const d=document.createElement('div');d.className='pt';pts.append(d);return d});
+ const mod=(x,n)=>((x%n)+n)%n,cam=()=>{const k=Math.floor(v),f=v-k,i=mod(k,N),j=(i+1)%N,l0=LON[i],l1=j?LON[j]:LON[0]+360,e=f*f*(3-2*f);return[l0+(l1-l0)*e,(MK[O[i]].c[1]*(1-e)+MK[O[j]].c[1]*e)*.72+4]};
+ function size(){W=c.clientWidth;X0=c.getBoundingClientRect().left-orb.getBoundingClientRect().left;const r=Math.min(1.75,devicePixelRatio||1),n=Math.min(900,Math.round(W*r));if(c.width!==n){c.width=c.height=n;if(gl)gl.viewport(0,0,n,n)}}
+ function init(){if(gl!==undefined)return;gl=c.getContext('webgl',{alpha:true,premultipliedAlpha:false,antialias:false,powerPreference:'low-power'})||null;if(!gl)return;
+  const P=gl.createProgram(),S=(t,s)=>{const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(P,h)};
+  S(gl.VERTEX_SHADER,'attribute vec2 xy;varying vec2 p;void main(){p=xy;gl_Position=vec4(xy,0.,1.);}');
+  S(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 p;uniform sampler2D s;uniform vec3 cam;void main(){vec2 q=p/.94;float d=length(q);if(d>1.06){gl_FragColor=vec4(0.);return;}if(d>1.){float h=1.-(d-1.)/.06;gl_FragColor=vec4(.05,.5,.95,h*h*.35);return;}
+  float z=sqrt(max(0.,1.-d*d));vec2 uv=vec2((atan(q.x,z*cam.z-q.y*cam.y)+cam.x)*0.159154943+0.5,0.5-asin(clamp(z*cam.y+q.y*cam.z,-1.,1.))*0.318309886);vec3 g=texture2D(s,uv).rgb;float l=clamp(.62-.45*q.x+.64*q.y,0.,1.25),r=g.g*g.g;
+  vec3 sea=vec3(.012,.036,.084)+l*vec3(.013,.045,.09),e=sea+r*vec3(.075,.285,.52)*(.37+l)+g.b*vec3(.105,.38,.55)*(.5+l);float c=max(0.,g.r-.035);e+=c*vec3(.76,1.18,1.48)+smoothstep(.35,.87,c)*vec3(.5,.22,.08);
+  float f=1.-z;vec3 air=mix(vec3(.06,.55,1.),vec3(.24,.11,.86),clamp(.36+.66*q.x-.7*q.y,0.,1.));e*=1.-.52*f;e+=air*(.18*f+.7*pow(f,4.)+1.5*pow(f,12.))*(.25+l)+vec3(.67,.85,1.)*pow(f,22.)*(.08+l);gl_FragColor=vec4(e,1.);}`);
+  gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS)){gl=null;return}gl.useProgram(P);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const q=gl.getAttribLocation(P,'xy');gl.enableVertexAttribArray(q);gl.vertexAttribPointer(q,2,gl.FLOAT,false,0,0);loc=gl.getUniformLocation(P,'cam');
+  const im=new Image;im.src='/m/earth-m.webp';(im.decode?im.decode():new Promise(r=>im.onload=r)).then(()=>{gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);ready=true;size();go()}).catch(()=>{});c.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false})}
+ const D=Math.PI/180;
+ function draw(){const[lo,la]=cam(),sl=Math.sin(la*D),co=Math.cos(la*D);if(ready){gl.uniform3f(loc,lo*D,sl,co);gl.drawArrays(gl.TRIANGLES,0,3)}
+  const R=W/2*.94,at=mod(Math.round(v),N);O.forEach((k,i)=>{const dl=(MK[k].c[0]-lo)*D,p=MK[k].c[1]*D,x=Math.cos(p)*Math.sin(dl),y=co*Math.sin(p)-sl*Math.cos(p)*Math.cos(dl),z=sl*Math.sin(p)+co*Math.cos(p)*Math.cos(dl);pt[i].style.transform=`translate(${(X0+W/2+x*R).toFixed(1)}px,${(W/2-y*R).toFixed(1)}px)`;pt[i].style.opacity=z>.12?1:0;pt[i].className=i===at?'pt on':'pt';
+   let d=mod(i-v+N/2,N)-N/2;const ad=Math.abs(d),s=Math.max(.38,1-ad*.5);nm[i].style.transform=`translateX(${(Math.sin(cl(d*.8,-1.57,1.57))*orb.clientWidth*.42).toFixed(1)}px) scale(${s.toFixed(3)})`;nm[i].style.opacity=ad>1.6?0:cl(1.12-ad*.5,0,1)});
+  if(at!==shown){shown=at;const m=MK[O[at]];orb.setAttribute('aria-valuenow',at+1);orb.setAttribute('aria-valuetext',m.n);fact.innerHTML='<h3></h3><strong></strong><span></span><small></small><a target="_blank" rel="noopener">看原始公告</a>';const q=fact.children;q[0].textContent=m.e;q[1].textContent=m.m;q[2].textContent=m.u;q[3].textContent=m.o+'・'+m.d+'・歷史資料，供學習參考';q[4].href=m.url}}
+ function spin(goal){cancelAnimationFrame(raf);const from=v,t0=performance.now(),T=RM?1:420;const f=t=>{const k=cl((t-t0)/T,0,1);v=from+(goal-from)*(1-Math.pow(1-k,3));draw();if(k<1)raf=requestAnimationFrame(f);else v=mod(goal,N)};raf=requestAnimationFrame(f)}
+ let pend=0;const q=()=>{if(!pend)pend=requestAnimationFrame(()=>{pend=0;draw()})};
+ orb.addEventListener('pointerdown',e=>{if(!e.isPrimary)return;cancelAnimationFrame(raf);drag={x:e.clientX,v,t:e.timeStamp,lx:e.clientX,m:0};vel=0});
+ orb.addEventListener('pointermove',e=>{if(!drag||!e.isPrimary)return;const dx=e.clientX-drag.x;if(!drag.m&&Math.abs(dx)<6)return;if(!drag.m){drag.m=1;try{orb.setPointerCapture(e.pointerId)}catch{}}const dt=Math.max(1,e.timeStamp-drag.t);vel=vel*.5+(e.clientX-drag.lx)/dt*.5;drag.t=e.timeStamp;drag.lx=e.clientX;v=drag.v-dx/(orb.clientWidth*.42);q()});
+ const up=e=>{if(!drag)return;const d=drag;drag=null;if(!d.m){if(e.type==='pointerup'){const r=orb.getBoundingClientRect(),f=(e.clientX-r.left)/r.width;if(f<.3)spin(Math.round(v)-1);else if(f>.7)spin(Math.round(v)+1);else spin(Math.round(v))}return}spin(Math.round(v-cl(vel*1.1,-1.4,1.4)))};orb.addEventListener('pointerup',up);orb.addEventListener('pointercancel',up);
+ orb.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();spin(Math.round(v)+k)}};
+ // 第一次看到地球時轉到台灣；Safari 要在動畫格裡畫才會顯示
+ let seen=false,hi=false;function go(){if(!ready||!seen)return;if(!hi){hi=true;v=N-1;spin(N)}else requestAnimationFrame(draw)}
+ see(orb,s=>{seen=s;if(s)go()},'-120px');document.addEventListener('visibilitychange',()=>{if(!document.hidden)go()});
+ size();draw();see(orb,s=>{if(s&&!near){near=true;init();size();draw()}},'700px');addEventListener('resize',()=>{const o=W;size();if(W!==o)draw()});
+})();
+
+/* ---------- 桌面 ---------- */
+(()=>{const bd=$('#bd'),KEY='haiyi-m-desk1',GAP=10,HT={k:[250,190],q:[156,156],r:[156,156],s:[156,156],z:[196,236]};
+ const dots='<svg viewBox="0 0 12 18" fill="currentColor"><circle cx="3" cy="3" r="1.700"/><circle cx="9" cy="3" r="1.700"/><circle cx="3" cy="9" r="1.700"/><circle cx="9" cy="9" r="1.700"/><circle cx="3" cy="15" r="1.700"/><circle cx="9" cy="15" r="1.700"/></svg>',rz='<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2h5v5M7 16H2v-5M16 2l-6 6M2 16l6-6"/></svg>';
+ const PR=[[['k',2],['q',1],['r',1],['s',1],['z',2]],[['r',2],['z',2],['k',2],['q',1],['s',1]]];const NAME={k:'XAU/USD',q:'示範報價',r:'風控儀表',s:'交易時段',z:'情境題'};
+ let L=PR[0].map(x=>[...x]),pos={},Wd=0,up=null;try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s)&&s.length===5&&s.every(x=>NAME[x[0]]&&(x[1]===1||x[1]===2)))L=s}catch{}
+ const T={};for(const k in NAME){const t=document.createElement('article');t.className='tl';t.innerHTML=`<header>${dots}<span>${NAME[k]}</span><button aria-label="改變${NAME[k]}大小">${rz}</button></header><div class="in"></div>`;bd.append(t);T[k]=t;t.in=t.lastChild;hook(k,t)}
+ // 排版：兩個小的並排，落單的自動補滿
+ function pack(){const P={};let y=0;for(let i=0;i<L.length;i++){const[k,w]=L[i];if(w===2){P[k]={x:0,y,w:2,h:HT[k][0]};y+=P[k].h+GAP;continue}const n=L[i+1];if(n&&n[1]===1){const h=Math.max(HT[k][1],HT[n[0]][1]);P[k]={x:0,y,w:1,h};P[n[0]]={x:1,y,w:1,h};y+=h+GAP;i++}else{P[k]={x:0,y,w:2,h:HT[k][0]};y+=P[k].h+GAP}}P.H=y-GAP;return P}
+ function lay(){Wd=bd.clientWidth;const cw=(Wd-GAP)/2;pos=pack();bd.style.height=pos.H+'px';for(const k in T){const p=pos[k],t=T[k],w=p.w===2?Wd:cw;p.px=p.x*(cw+GAP);p.pw=w;t.style.width=w+'px';t.style.height=p.h+'px';t.classList.toggle('w2',p.w===2);if(k!==up)t.style.transform=`translate(${p.px}px,${p.y}px)`}dK()}
+ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(L))}catch{}};
+ function hook(k,t){const h=t.firstChild;let d=null;h.querySelector('button').onclick=()=>{const e=L.find(x=>x[0]===k);e[1]=pos[k].w===2?1:2;if(e[1]===1){const i=L.indexOf(e),n=L[i+1],p=L[i-1];if(!(n&&n[1]===1)&&!(p&&p[1]===1)){const o=n||p;if(o)o[1]=1}}mark(-1);lay();save()};
+  h.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.target.closest('button'))return;h.setPointerCapture(e.pointerId);const p=pos[k];d={x:e.clientX,y:e.clientY,ox:p.px,oy:p.y};up=k;t.classList.add('up');t.style.transform=`translate(${p.px}px,${p.y}px) scale(1.030)`;navigator.vibrate&&navigator.vibrate(8)});
+  let pd=0,le;h.addEventListener('pointermove',e=>{if(!d)return;le=e;if(pd)return;pd=requestAnimationFrame(()=>{pd=0;if(!d)return;const x=d.ox+le.clientX-d.x,y=d.oy+le.clientY-d.y;t.style.transform=`translate(${x}px,${y}px) scale(1.030)`;
+    const cx=x+t.offsetWidth/2,cy=y+46;let to=null;for(const q in T){if(q===k)continue;const p=pos[q];if(cx>p.px&&cx<p.px+p.pw&&cy>p.y&&cy<p.y+p.h){to=q;break}}
+    if(to&&to!==d.last){const i=L.findIndex(z=>z[0]===k),j=L.findIndex(z=>z[0]===to),m=L.splice(i,1)[0];L.splice(j,0,m);d.last=to;mark(-1);lay()}else if(!to)d.last=null})});
+  const end=()=>{if(!d)return;d=null;up=null;t.classList.remove('up');lay();save()};h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)}
+ const mark=i=>$$('[data-p]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.p===i));$$('[data-p]').forEach(b=>b.onclick=()=>{L=PR[+b.dataset.p].map(x=>[...x]);mark(+b.dataset.p);lay();save()});
+ // 內容
+ T.k.in.innerHTML='<canvas></canvas>';const kc=T.k.in.firstChild;let s=77;const r=()=>(s=(s*16807)%2147483647)/2147483647;const K=[];{let p=50;for(let i=0;i<90;i++){const o=p;p=cl(p+(r()-.47)*13+(48-p)*.04,12,92);K.push({o,c:p,h:Math.max(o,p)+r()*6,l:Math.min(o,p)-r()*6})}}
+ const FN='"Noto Sans TC","PingFang TC",sans-serif';
+ function dK(){const w=kc.clientWidth,h=kc.clientHeight;if(w<8||h<8)return;const R=Math.min(2,devicePixelRatio||1);if(kc.width!==Math.round(w*R)||kc.height!==Math.round(h*R)){kc.width=Math.round(w*R);kc.height=Math.round(h*R)}const x=kc.getContext('2d');x.setTransform(R,0,0,R,0,0);x.clearRect(0,0,w,h);const ax=w>240?54:0,n=Math.floor((w-ax-12)/9),d=K.slice(-n),mx=Math.max(...d.map(k=>k.h)),mn=Math.min(...d.map(k=>k.l)),y=q=>6+(mx-q)/(mx-mn)*(h-18),sw=(w-ax-12)/n,pr=q=>(2600+q*.9).toFixed(1);
+  x.font='12px '+FN;if(ax){x.strokeStyle='#1c2a40';x.fillStyle='#99ABC1';for(let i=0;i<=3;i++){const q=mn+(mx-mn)*i/3,Y=y(q);x.beginPath();x.moveTo(0,Y);x.lineTo(w-ax,Y);x.stroke();x.fillText(pr(q),w-ax+6,Y+4)}}
+  for(const u of[1,0]){x.fillStyle=u?'#35e6f2':'#a77bff';d.forEach((k,i)=>{if((k.c>=k.o)!=u)return;const X=6+i*sw+sw/2,t=y(Math.max(k.o,k.c));x.fillRect(X-.5,y(k.h),1,y(k.l)-y(k.h));x.fillRect(X-sw*.34,t,sw*.68,Math.max(1,y(Math.min(k.o,k.c))-t))})}
+  x.strokeStyle='#ffcf7a';x.lineWidth=1.6;x.beginPath();let sum=0;const all=K.slice(-n-19);all.forEach((k,i)=>{sum+=k.c;if(i>=20)sum-=all[i-20].c;const j=i-(all.length-n);if(j>=0){const X=6+j*sw+sw/2,Y=y(sum/Math.min(20,i+1));j?x.lineTo(X,Y):x.moveTo(X,Y)}});x.stroke();if(ax){const Y=y(d[n-1].c);x.fillStyle='#35e6f2';x.fillRect(w-ax+2,Y-10,ax-4,20);x.fillStyle='#03121a';x.fillText(pr(d[n-1].c),w-ax+6,Y+4)}}
+ const Q=[['EUR/USD',1.0842,4],['USD/JPY',151.35,2],['GBP/USD',1.2713,4],['AUD/USD',.6542,4]].map(q=>({n:q[0],p:q[1],o:q[1]*(1+(r()-.5)*.003),d:q[2]}));T.q.in.innerHTML=Q.map(q=>`<div class="q"><b>${q.n}</b><span></span></div>`).join('');const qs=[...T.q.in.querySelectorAll('span')],dQ=()=>Q.forEach((q,i)=>{qs[i].textContent=q.p.toFixed(q.d);qs[i].className=q.p>=q.o?'u':'d'});
+ const ring=(n,f,t,c)=>`<div><svg viewBox="0 0 80 80"><path d="M17 63A32 32 0 1 1 63 63" fill="none" stroke="#1c2a40" stroke-width="8" stroke-linecap="round"/><path d="M17 63A32 32 0 1 1 63 63" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="${f} 200"/><text x="40" y="47" text-anchor="middle">${t}</text></svg>${n}</div>`;T.r.in.innerHTML='<div class="g">'+ring('持倉風險',13,'1.3%','#a77bff')+ring('目前回撤',7,'0.7%','#a77bff')+ring('有設停損',89,'89%','#35e6f2')+'</div>';
+ const dS=()=>{const n=new Date;T.s.in.innerHTML='<div class="se">'+[['雪梨','Australia/Sydney'],['東京','Asia/Tokyo'],['倫敦','Europe/London'],['紐約','America/New_York']].map(([c,z])=>{const o=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit',weekday:'short'}).formatToParts(n).map(p=>[p.type,p.value])),m=+o.hour*60+ +o.minute,wk=!/S(at|un)/.test(o.weekday),q=wk&&m>=480&&m<1020;return`<span class="${q?'on':''}">${c}</span><span>${o.hour}:${o.minute}</span><em class="${q?'on':''}">${q?'交易中':wk?'未開盤':'休市'}</em>`}).join('')+'</div>'};
+ const dZ=()=>{T.z.in.innerHTML='<div class="qz">虛擬資金 10,000，一筆最多賠 1%。EUR/USD 停損 50 點，下幾手？<div><button>0.2</button><button>1</button><button>2</button></div><p hidden></p></div>';const b=[...T.z.in.querySelectorAll('button')],p=T.z.in.querySelector('p');b.forEach((e,i)=>e.onclick=()=>{b.forEach((q,j)=>q.className=j===0?'ok':'no');p.hidden=false;p.textContent=(i?'再算一次：':'對。')+'最多賠 100，每手賠 500，所以是 0.2 手。'})};
+ dQ();dS();dZ();lay();let id=0;see(bd,s=>{clearInterval(id);id=0;if(s&&!RM){dS();id=setInterval(()=>{if(document.hidden||up)return;Q.forEach(q=>q.p*=1+(Math.random()-.5)*.0005);dQ();const c=K[K.length-1];c.c=cl(c.c+(Math.random()-.5)*5,8,95);c.h=Math.max(c.h,c.c);c.l=Math.min(c.l,c.c);if(Math.random()<.14){K.shift();K.push({o:c.c,c:c.c,h:c.c,l:c.c})}dK()},800)}});addEventListener('resize',()=>{if(bd.clientWidth!==Wd)lay()});
+})();
+})();
+</script></body></html>
