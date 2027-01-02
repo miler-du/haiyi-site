@@ -22,6 +22,7 @@ h1,h2{line-height:1.22;letter-spacing:.01em;font-weight:800;text-wrap:balance}h2
 .cur{height:200svh;position:relative}.ttl{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding:70px var(--pad) var(--dock);overflow:hidden}
 .film{position:relative;z-index:2;height:100svh;margin-top:-100svh;background:#04060c;overflow:hidden}
 .film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+video::-webkit-media-controls,video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
 .film::after{content:"";position:absolute;inset:auto 0 0;height:62%;background:linear-gradient(#04060c00,#04060cb8 52%,#04060cf2);pointer-events:none}
 .fx{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:calc(var(--dock) + 18px)}
 .say{font-size:25px;font-weight:800;line-height:1.35;min-height:2.7em;display:flex;align-items:flex-end;transition:opacity .35s;text-wrap:balance}
@@ -74,7 +75,7 @@ footer{padding:64px var(--pad) 34px;color:var(--t2);font-size:15px}footer>b{disp
 <div class="cur">
  <div class="ttl" id="ttl"><div class="lamp" aria-hidden="true"><img src="/m/logo-m.webp" alt=""><div><img src="/m/logo-m.webp" alt=""></div></div>
   <h1><span>看懂市場，</span><span>先看懂風險。</span></h1><p>行情是示範行情，資金是虛擬資金。做錯了，可以重來。</p></div>
- <div class="film" id="film"><video id="cv" poster="/m/poster-v1.jpg" muted playsinline loop autoplay preload="auto" aria-label="開場影片：深夜有人在看盤，鏡頭衝進 K 線，映進眼睛裡，再到夜裡開車，最後看見台北 101"><source src="/m/film-v1.mp4" type="video/mp4"></video>
+ <div class="film" id="film"><video id="cv" poster="/m/poster-v1.jpg" muted playsinline loop autoplay disablepictureinpicture preload="auto" aria-label="開場影片：深夜有人在看盤，鏡頭衝進 K 線，映進眼睛裡，再到夜裡開車，最後看見台北 101"><source src="/m/film-v1.mp4" type="video/mp4"></video>
   <div class="fx"><p class="say" id="say"></p><p class="l">外匯與黃金的模擬練習。虛擬資金，免註冊。</p><a class="btn" href="https://miler-du.github.io/haiyi-fx-beginner/?utm_source=official_site&utm_medium=m_film&utm_campaign=home">免費開始練習</a></div></div>
 </div>
 
@@ -112,14 +113,17 @@ const see=(el,cb,m='0px')=>new IntersectionObserver(e=>cb(e[e.length-1].isInters
 const cv=$('#cv'),say=$('#say'),TALE=[[0,3.8,'夜深了，他還沒睡。'],[3.9,5.9,'每一次起伏，都在催他決定。'],[6.2,9.8,'他看見機會，也看見了風險。'],[10,11.9,'衝出去之前，先想好怎麼停。'],[12.2,15.8,'台北。故事從這裡開始。']];
 let vis=true;const play=()=>{if(vis&&!document.hidden&&!RM){if(cv.paused)cv.play().catch(()=>{})}else if(!cv.paused)cv.pause()};cv.muted=true;
 cv.addEventListener('timeupdate',()=>{const t=cv.currentTime,s=TALE.find(q=>t>=q[0]&&t<q[1]),x=s?s[2]:'';if(x!==say.dataset.t){say.dataset.t=x;say.style.opacity=0;setTimeout(()=>{if(say.dataset.t===x&&x){say.textContent=x;say.style.opacity=1}},say.textContent?220:0)}});
-say.textContent=TALE[0][2];say.dataset.t=TALE[0][2];see($('#film'),v=>{vis=v;play()});see($('#ttl'),v=>$('#ttl').classList.toggle('play',v));
+say.textContent=TALE[0][2];say.dataset.t=TALE[0][2];see($('#film'),v=>{vis=v;if(v&&on&&!a.paused&&Math.abs(a.currentTime%16-cv.currentTime)>.3)cv.currentTime=a.currentTime%16;play()});see($('#ttl'),v=>$('#ttl').classList.toggle('play',v));
 
 /* ---------- 音樂：手機規定要先碰一下才能出聲 ---------- */
-const a=$('#bgm'),sb=$('#snd');let on=false;const mem=v=>{try{if(v===undefined)return localStorage.getItem('haiyi-sound');localStorage.setItem('haiyi-sound',v)}catch{}};
+const a=$('#bgm'),sb=$('#snd');let on=false;const mem=v=>{try{if(v===undefined)return sessionStorage.getItem('haiyi-sound');sessionStorage.setItem('haiyi-sound',v)}catch{}};
 const ui=()=>{sb.setAttribute('aria-pressed',on);sb.setAttribute('aria-label',on?'關閉背景音樂':'開啟背景音樂')};
-const sound=async v=>{on=v;ui();if(!v){a.pause();return}try{a.volume=.55;if(!a.currentTime&&!cv.paused)a.currentTime=cv.currentTime;await a.play();if(!on)a.pause()}catch{on=false;ui()}};
-sb.onclick=e=>{e.stopPropagation();off();sound(!on);mem(on?'on':'off');play()};
-const first=e=>{play();if(e.target.closest&&e.target.closest('#snd,a'))return;off();if(mem()!=='off')sound(true)};const off=()=>removeEventListener('click',first,true);addEventListener('click',first,true);
+// 一打開就試著播；手機不准的話，第一次碰畫面就接著播。只有手動關才會停，往下滑不會停
+let busy=false;const sound=async v=>{if(!v){on=false;ui();a.pause();return}if(busy||on)return;busy=true;try{a.volume=.55;if(!a.currentTime&&!cv.paused)a.currentTime=cv.currentTime;await a.play();on=true}catch{on=false}busy=false;ui()};
+const EV=['touchend','pointerup','click','keydown'],off=()=>EV.forEach(k=>removeEventListener(k,first,true));
+async function first(e){play();if(on||e.target.closest&&e.target.closest('#snd,a'))return;if(mem()==='off'){off();return}await sound(true);if(on)off()}
+EV.forEach(k=>addEventListener(k,first,true));if(mem()!=='off')sound(true).then(()=>{if(on)off()});
+sb.onclick=e=>{e.stopPropagation();off();const v=!on;mem(v?'on':'off');sound(v);play()};
 let was=false;document.addEventListener('visibilitychange',()=>{play();if(document.hidden){was=on&&!a.paused;a.pause()}else if(was&&on)a.play().catch(()=>{on=false;ui()})});addEventListener('pagehide',()=>a.pause());addEventListener('pageshow',play);
 
 /* ---------- 地球：手指左右滑，停在最近的市場 ---------- */
